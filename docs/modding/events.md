@@ -1,6 +1,6 @@
 # Events and quests {#events}
 
-Each `handlers` entry specifies an event, target UID and original script in `expected`. Copy the opcodes from **Script IDE** including the final `\n`. A different campaign script stops the build.
+In `handlers`, specify the event, target UID and [original script in `expected`](#expected).
 
 | Event | Timing | Commands |
 |---|---|---|
@@ -15,32 +15,47 @@ Each mod can register one handler per `event` and `uid` pair. [Combined subscrip
 
 ## One-time reward {#reward}
 
-In this Steam `743506` example, an NPC gives one unit of item 0 if the player has item 1. The `when` check leaves item 1 in the inventory.
+Talk to the Swamp Goblin with a Medium Healing Potion (`1`) in your inventory. Defeat Seamus and return to the goblin for one Small Healing Potion (`0`). The `when` condition checks for the medium potion only when accepting the quest. It stays in your inventory.
 
-~~~json title="visitor.events.json"
-{
-  "version": 1,
-  "modId": "visitor",
-  "handlers": [{
-    "event": "NpcInteraction",
-    "uid": "8B410394",
-    "expected": "!.6D341F95.0\n#\n",
-    "when": {"item": 1, "amount": 1},
-    "quest": {"from": 0, "to": 1, "reward": {"item": 0, "amount": 1}}
-  }]
-}
+[Download tiralin-trial.zan.json](../assets/tiralin-trial.zan.json){ download }
+
+~~~json title="tiralin-trial.zan.json"
+--8<-- "docs/assets/tiralin-trial.zan.json"
 ~~~
 
-Use the item number from [CardId](../internal/CardId.md) for `item`. The first reward changes the NPC state from 0 to 1. Later conversations skip the reward. State belongs to the NPC placement in the scene. Check which values its scripts already use before choosing `from` and `to`.
+### Reading `expected` {#expected}
+
+`expected` holds a copy of the original game script. At deployment the compiler compares it with the campaign script before adding the quest. The `quest` block defines the reward.
+
+In [Studio](studio.md), open **Script IDE**, find the NPC by UID and switch to **Opcodes**. Copy the entire event script.
+
+| JSON field | NPC | Event |
+|---|---|---|
+| `handlers[0].expected` | Swamp Goblin `B517A5B4` | `Trigger` |
+| `quest.defeat.expected` | Seamus `7982B534` | `Defeated` |
+
+Seamus’s script contains six [commands](../internal/Scripts.md#commands). In JSON, `\n` separates commands and `\\` represents one backslash. Keep the final `\n` too.
+
+| Opcodes | Commands |
+|---|---|
+| `&.1000` | `setCamera.1000` |
+| `\.-1.-1.0` | `setTalkLabels.-1.-1.0` |
+| `J.7FB2C535` | `talk.7FB2C535` |
+| `#` | `waitForUser` |
+| `).3.4` | `changeWaypoint.3.4` |
+| `-` | `removeNpc` |
+
+If the compiler reports a mismatch, check the UID, event and original campaign script. Update `expected` only after checking that the quest still works with the changes.
 
 ## Defeat and return {#linked}
 
-| Stage | Action |
+| Stage | What happens |
 |---|---|
-| 0 → 1 | Accept the quest from the giver |
-| 1 → 2 | Defeat the opponent in `quest.defeat` in another scene |
-| 2 → 3 | Return to collect the reward |
+| 0 → 1 | The goblin gives the quest in scene `232` at trigger `14` |
+| 1 → 2 | The player defeats Seamus in scene `231` at trigger `55` |
+| 2 → 3 | The goblin gives one Small Healing Potion |
+| 3 | Later conversations give no further reward |
 
-Set `quest.scene` and `quest.trigger` to the giver’s placement. For the opponent, supply `uid`, `scene`, `trigger` and the original `Defeated` script in `expected`. Defeating the opponent before acceptance does not count.
+Defeating Seamus before accepting the quest does not count. In `item`, use the [item number](../resources/FBS/fb0x04.md#order) from `CardId`.
 
-Before `LoadGame` and `Saving`, Foundation copies the stage to `quest.key`. [Save rules](saves.md#rules) can read it in `when`. NPC state controls the stage in game.
+Before `LoadGame` and `Saving`, Foundation copies the stage to the `tiralin` key named by `quest.key`. [Save rules](saves.md#rules) can check it in `when`.

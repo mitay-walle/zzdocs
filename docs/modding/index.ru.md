@@ -1,6 +1,6 @@
 # Первый мод для ZanZarah {#modding-principles}
 
-Малый бальзам будет лечить на **25 HP вместо 20**. Для базовой кампании Steam `743506` нужны Vortex с расширением ZanZarah и включённый [Modding Foundation](foundation.md).
+Малый бальзам будет лечить на **25 HP вместо 20**. Для базовой кампании нужны Vortex с расширением ZanZarah и включённый [Modding Foundation](foundation.md).
 
 ## Выберите один способ {#source}
 

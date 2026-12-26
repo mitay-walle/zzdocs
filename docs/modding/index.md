@@ -1,6 +1,6 @@
 # Your first ZanZarah mod {#modding-principles}
 
-Make the Small Healing Potion restore **25 HP instead of 20**. Use the base Steam campaign `743506`, Vortex with the ZanZarah extension and [Modding Foundation](foundation.md) enabled.
+Make the Small Healing Potion restore **25 HP instead of 20**. Use the base campaign, Vortex with the ZanZarah extension and [Modding Foundation](foundation.md) enabled.
 
 ## Choose one method {#source}
 

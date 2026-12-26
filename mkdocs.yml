@@ -59,6 +59,7 @@ nav:
       - modding/studio.md
       - modding/foundation.md
       - modding/records.md
+      - modding/merge.md
       - modding/events.md
       - modding/scenes.md
       - modding/localization.md

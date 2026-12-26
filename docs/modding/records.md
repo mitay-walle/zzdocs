@@ -23,9 +23,9 @@ With `identityVersion: 1`, a new record uses the string ID `modId:type:localId`.
 | 5 | NPC | `forest:npc:keeper` |
 | 6 | Dialogue | `forest:dialogue:welcome` |
 
-`modId` and `localId` each contain 1–64 characters. Start with a lowercase letter (a–z) or digit. Dots and hyphens are also allowed after the first character.
+Use 1–64 lowercase letters (a–z), digits, dots or hyphens for each `modId` and `localId`. A dot or hyphen cannot come first.
 
-Studio may write a local UID such as `ABCDE000`. In the `forest` mod this resolves to `forest:fairy:abcde000`. Vortex assigns an in-game UID at deployment. Keep both names stable so [saves](saves.md#recovery) can identify the record.
+Keep `modId` and `localId` stable across updates so [saves](saves.md#recovery) can find the record.
 
 ## Create a fairy in Studio {#fairy}
 
@@ -37,24 +37,4 @@ Studio may write a local UID such as `ABCDE000`. In the `forest` mod this resolv
 
 [JSON example with portrait and stats](atlases.md#fairies)
 
-## Patch another mod {#patch}
-
-Declare the minimum version of the owning mod in `requires`. Use the qualified ID and original `expected` value in `database.changes`.
-
-~~~json
-{
-  "version": 1,
-  "modId": "fern-balance",
-  "identityVersion": 1,
-  "requires": {"forest": "1.0.0"},
-  "database": {
-    "lang": "en",
-    "changes": [{
-      "db": 1, "uid": "forest:fairy:fern",
-      "key": "hp", "expected": 251, "value": 260
-    }]
-  }
-}
-~~~
-
-Changes to different fields combine. For the same field, the last edit in Vortex order wins.
+[Patch another mod and check `expected`](merge.md#patch){#patch}
