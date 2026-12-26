@@ -39,3 +39,5 @@ Install the ZIP you built in Vortex and enable `small-heal`.
 2. Choose a conscious fairy missing at least 25 HP.
 3. Use a Small Healing Potion.
 4. Check that the fairy recovered **25 HP**.
+
+[Installer options (FOMOD)](fomod.md)

@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:noNamespaceSchemaLocation="http://qconsulting.ca/fo3/ModConfig5.0.xsd">
+  <moduleName>ZanZarah UI Example</moduleName>
+  <installSteps order="Explicit">
+    <installStep name="1. Fairies and spells">
+      <optionalFileGroups order="Explicit">
+        <group name="Fairy portraits" type="SelectExactlyOne">
+          <plugins order="Explicit">
+            <plugin name="Original portraits">
+              <description>Keep the original fairy portraits.</description>
+              <image path="fomod\portraits-before.png"/>
+              <files/>
+              <typeDescriptor><type name="Optional"/></typeDescriptor>
+            </plugin>
+            <plugin name="HD portraits">
+              <description>Use high-resolution portraits in the fairy book.</description>
+              <image path="fomod\portraits-after.png"/>
+              <files><folder source="portraits" destination="Resources\Bitmaps"/></files>
+              <typeDescriptor><type name="Recommended"/></typeDescriptor>
+            </plugin>
+          </plugins>
+        </group>
+        <group name="Spell icons" type="SelectExactlyOne">
+          <plugins order="Explicit">
+            <plugin name="Original spells">
+              <description>Keep the original spell icons.</description>
+              <image path="fomod\spells-before.png"/>
+              <files/>
+              <typeDescriptor><type name="Optional"/></typeDescriptor>
+            </plugin>
+            <plugin name="HD spells">
+              <description>Use high-resolution spell icons.</description>
+              <image path="fomod\spells-after.png"/>
+              <files><folder source="spells" destination="Resources\Bitmaps"/></files>
+              <typeDescriptor><type name="Recommended"/></typeDescriptor>
+            </plugin>
+          </plugins>
+        </group>
+      </optionalFileGroups>
+    </installStep>
+    <installStep name="2. Optional textures">
+      <optionalFileGroups order="Explicit">
+        <group name="Extras" type="SelectAny">
+          <plugins order="Explicit">
+            <plugin name="HD inventory items">
+              <description>Replace item icons in the inventory.</description>
+              <image path="fomod\items-after.png"/>
+              <conditionFlags><flag name="items">on</flag></conditionFlags>
+              <typeDescriptor><type name="Optional"/></typeDescriptor>
+            </plugin>
+            <plugin name="HD world map">
+              <description>Replace the world map texture and its opacity mask.</description>
+              <image path="fomod\map-after.png"/>
+              <conditionFlags><flag name="map">on</flag></conditionFlags>
+              <typeDescriptor><type name="Optional"/></typeDescriptor>
+            </plugin>
+          </plugins>
+        </group>
+      </optionalFileGroups>
+    </installStep>
+  </installSteps>
+  <conditionalFileInstalls>
+    <patterns>
+      <pattern>
+        <dependencies operator="And">
+          <flagDependency flag="items" value="on"/>
+        </dependencies>
+        <files><folder source="items" destination="Resources\Bitmaps"/></files>
+      </pattern>
+      <pattern>
+        <dependencies operator="And">
+          <flagDependency flag="map" value="on"/>
+        </dependencies>
+        <files><folder source="map" destination="Resources\Bitmaps"/></files>
+      </pattern>
+    </patterns>
+  </conditionalFileInstalls>
+</config>
