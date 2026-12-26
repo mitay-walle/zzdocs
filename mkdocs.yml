@@ -1,11 +1,144 @@
-site_name: ZanZarah Knowledge Base
+INHERIT: i18n.yml
 site_url: https://mitay-walle.github.io/zzdocs/
+repo_url: https://github.com/mitay-walle/zzdocs
+repo_name: mitay-walle/zzdocs
+edit_uri: edit/master/docs/
 theme:
-  name: 'material'
-  custom_dir: 'custom_dir/'
+  name: material
+  font: false
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.indexes
+    - navigation.top
+    - navigation.footer
+    - navigation.tracking
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+    - content.action.edit
+  palette:
+    - media: "(prefers-color-scheme)"
+      scheme: default
+      primary: teal
+      accent: deep orange
+      toggle:
+        icon: material/brightness-auto
+        name: Switch to light mode
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: teal
+      accent: deep orange
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: teal
+      accent: amber
+      toggle:
+        icon: material/brightness-4
+        name: Switch to system preference
 markdown_extensions:
   - wikilinks:
       base_url: ''
       end_url: '.md'
+  - attr_list
+  - pymdownx.highlight
+  - pymdownx.superfences
   - toc:
       permalink: true
+      slugify: !!python/name:markdown.extensions.toc.slugify_unicode
+
+nav:
+  - Home: index.md
+  - Scripts:
+      - internal/Scripts.md
+      - Script commands:
+          - internal/script commands/fight.md
+          - internal/script commands/givePlayerCards.md
+          - internal/script commands/ifPlayerHasCards.md
+          - internal/script commands/ifPlayerHasSpecials.md
+          - internal/script commands/lookAtPlayer.md
+          - internal/script commands/modifyWizform.md
+          - internal/script commands/removeNpc.md
+          - internal/script commands/removePlayerCards.md
+          - internal/script commands/say.md
+          - internal/script commands/setCamera.md
+          - internal/script commands/setupGambling.md
+          - internal/script commands/spell.md
+          - internal/script commands/wizform.md
+  - Engine:
+      - internal/AmbientSoundMgr.md
+      - internal/Animals.md
+      - internal/Behaviors.md
+      - internal/CardId.md
+      - internal/Classes.md
+      - internal/GlobalVars.md
+      - internal/RenderOrder.md
+      - internal/RenderStates.md
+      - internal/Spell Damage.md
+      - internal/Triggers.md
+      - internal/ZZVersion.md
+      - internal/randomFairySelection.md
+  - Resources:
+      - resources/index.md
+      - Database:
+          - resources/FBS/index.md
+          - resources/FBS/fb0x01.md
+          - resources/FBS/fb0x02.md
+          - resources/FBS/fb0x03.md
+          - resources/FBS/fb0x04.md
+          - resources/FBS/fb0x05.md
+          - resources/FBS/fb0x06.md
+      - Scenes:
+          - resources/SCN/index.md
+          - resources/SCN/SCN_2DSample.md
+          - resources/SCN/SCN_3DSample.md
+          - resources/SCN/SCN_AmbientSound.md
+          - resources/SCN/SCN_Backdrop.md
+          - resources/SCN/SCN_Behavior.md
+          - resources/SCN/SCN_Dataset.md
+          - resources/SCN/SCN_DynamicModel.md
+          - resources/SCN/SCN_Effect.md
+          - resources/SCN/SCN_FOModel.md
+          - resources/SCN/SCN_Light.md
+          - resources/SCN/SCN_Misc.md
+          - resources/SCN/SCN_Model.md
+          - resources/SCN/SCN_Music.md
+          - resources/SCN/SCN_Sample.md
+          - resources/SCN/SCN_Scene.md
+          - resources/SCN/SCN_TextureProperty.md
+          - resources/SCN/SCN_Trigger.md
+          - resources/SCN/SCN_VertexModifier.md
+          - resources/SCN/SCN_WaypointSystem.md
+      - RenderWare:
+          - resources/RWBS/index.md
+          - resources/RWBS/RWAnimationPLG.md
+          - resources/RWBS/RWAtomic.md
+          - resources/RWBS/RWAtomicSection.md
+          - resources/RWBS/RWBinMeshPLG.md
+          - resources/RWBS/RWClump.md
+          - resources/RWBS/RWCollisionPLG.md
+          - resources/RWBS/RWExtension.md
+          - resources/RWBS/RWFrameList.md
+          - resources/RWBS/RWGeometry.md
+          - resources/RWBS/RWGeometryList.md
+          - resources/RWBS/RWMaterial.md
+          - resources/RWBS/RWMaterialList.md
+          - resources/RWBS/RWMorphPLG.md
+          - resources/RWBS/RWPlaneSection.md
+          - resources/RWBS/RWSkinPLG.md
+          - resources/RWBS/RWString.md
+          - resources/RWBS/RWStruct.md
+          - resources/RWBS/RWTexture.md
+          - resources/RWBS/RWWorld.md
+      - Configuration:
+          - resources/CFG/CFG_Map.md
+          - resources/CFG/CFG_Vars.md
+      - resources/AED.md
+      - resources/BSP.md
+      - resources/DAT.md
+      - resources/DFF.md
+      - resources/SKA.md
+  - History: Status.md

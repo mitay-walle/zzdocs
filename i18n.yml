@@ -1,0 +1,48 @@
+site_name: ZanZarah Knowledge Base
+plugins:
+  - search:
+      lang: [en, ru]
+  - i18n:
+      docs_structure: suffix
+      languages:
+        - locale: en
+          default: true
+          name: English
+          build: true
+        - locale: ru
+          name: Русский
+          build: true
+          site_name: База знаний ZanZarah
+          nav_translations:
+            Home: Главная
+            Engine: Движок
+            Scripts: Скрипты
+            Database: База данных
+            Scenes: Сцены
+            Configuration: Настройки
+            Resources: Ресурсы
+            Script commands: Команды скриптов
+            History: История
+          theme:
+            palette:
+              - media: "(prefers-color-scheme)"
+                scheme: default
+                primary: teal
+                accent: deep orange
+                toggle:
+                  icon: material/brightness-auto
+                  name: Включить светлую тему
+              - media: "(prefers-color-scheme: light)"
+                scheme: default
+                primary: teal
+                accent: deep orange
+                toggle:
+                  icon: material/brightness-7
+                  name: Включить тёмную тему
+              - media: "(prefers-color-scheme: dark)"
+                scheme: slate
+                primary: teal
+                accent: amber
+                toggle:
+                  icon: material/brightness-4
+                  name: Использовать системную тему
