@@ -118,89 +118,89 @@ exit
 
 ## Commands
 
-| Char | Max args | Stops |          Name         | Description |
-|:----:|:--------:|:-----:|-----------------------|-------------|
-|  !   |     2    |   No  | say                   | [triggers a dialog line](./script commands/say.md)
-|  C   |     1    |   No  | setModel              | single arg is name of [AED file](../resources/AED.md)
-|  "   |     2    |   No  | choice                |
-|  #   |     0    |  Yes  | waitForUser           |
-|  $   |     1    |   No  | label                 | single arg is numeric label identifier, used with goto command
-|  &   |     1    |   No  | setCamera             | [moves the camera](./script commands/setCamera.md)
-|  %   |     0    |  Yes  | exit                  | stops script execution
-|  '   |     3    |   No  | wizform               | [adds a fairy](./script commands/wizform.md)
-|  (   |     3    |   No  | spell                 | [adds a spell](./script commands/spell.md)
-|  8   |     0    |   No  | else                  | [see control flow](#control-flow), sometimes refered as "item"
-|  )   |     2    |  Yes  | changeWaypoint        |
-|  *   |     2    |  Yes  | fight                 | [starts a duel](./script commands/fight.md)
-|  +   |     2    |  Yes  | lookAtPlayer          | [NPC looks at the player](./script commands/lookAtPlayer.md)
-|  ,   |     1    |   No  | changeDatabase        | NPC changes its database row (single fb0x05 UID argument) permanently
-|  -   |     0    |   No  | removeNpc             | [removes a NPC](./script commands/removeNpc.md)
-|  .   |     0    |  Yes  | catchWizform          |
-|  0   |     0    |  Yes  | killPlayer            | kills the player (captain obvious)
-|  5   |     1    |   No  | tradingCurrency       | sets the currency item by single fb0x04 UID argument
-|  2   |     2    |   No  | tradingItem           | adds a buyable item with a price (first arg) and a fb0x04 UID argument
-|  3   |     2    |   No  | tradingSpell          | adds a buyable spell with a price (first arg) and a fb0x03 UID argument
-|  4   |     2    |   No  | tradingWizform        | adds a buyable fairy with a price (first arg) and a fb0x01 UID argument
-|  1   |     3    |   No  | givePlayerCards       | [adds cards (item/spell/fairy) to the player](./script commands/givePlayerCards.md)
-|  B   |     3    |   No  | setupGambling         | [adds chances for cards/blanks](./script commands/setupGambling.md)
-|  6   |     3    |   No  | ifPlayerHasCards      | [branches based on cards in inventory](./script commands/ifPlayerHasCards.md)
-|  @   |     2    |   No  | ifPlayerHasSpecials   | [branches based on special conditions](./script commands/ifPlayerHasSpecials.md)
-|  =   |     1    |   No  | ifTriggerIsActive     |
-|  9   |     3    |   No  | removePlayerCards     | [removes cards from the players inventory](./script commands/removePlayerCards.md)
-|  :   |     2    |  Yes  | moveSystem            |
-|  ?   |     1    |   No  | movementSpeed         | Sets the movement speed to a tenth of the single numerical parameter
-|  ;   |     2    |   No  | modifyWizform         | [Changes the triggered fairy](./script commands/modifyWizform.md)
-|  <   |     1    |   No  | lockUserInput         |
-|  >   |     3    |   No  | modifyTrigger         |
-|  A   |     2    |  Yes  | playAnimation         |
-|  D   |     1    |   No  | ifIsWizform           |
-|  E   |     0    |  Yes  | startPrelude          |
-|  F   |     0    |  Yes  | npcWizFormEscapes     |
-|  G   |     1    |   No  | dance                 |
-|  H   |     2    |   No  | setGlobal             |
-|  I   |     2    |   No  | beginIf_global        |
-|  J   |     2    |   No  | talk                  |
-|  K   |     1    |   No  | goto                  |
-|  L   |     2    |   No  | gotoRandomLabel       |
-|  M   |     3    |   No  | ask                   |
-|  N   |     3    |   No  | chafferWizForms       |
-|  O   |     1    |   No  | setNpcType            |
-|  P   |     2    |   No  | deployNpcAtTrigger    |
-|  Q   |     1    |  Yes  | delay                 |
-|  R   |     2    |   No  | gotoLabelByRandom     |
-|  S   |     1    |   No  | ifCloseToWaypoint     |
-|  T   |     0    |   No  | removeWizForms        |
-|  U   |     1    |   No  | ifNpcModifierHasValue |
-|  V   |     3    |   No  | setNpcModifier        |
-|  W   |     3    |   No  | defaultWizForm        |
-|  X   |     0    |  Yes  | idle                  |
-|  Y   |     1    |   No  | ifPlayerIsClose       |
-|  Z   |     2    |   No  | ifNumberOfNpcsIs      |
-|  [   |     2    |   No  | startEffect           |
-|  \   |     3    |   No  | setTalkLabels         |
-|  ]   |     1    |   No  | setCollision          |
-|  ^   |     1    |   No  | tradeWizform          |
-|  _   |     3    |   No  | createDynamicItems    |
-|  `   |     1    |  Yes  | playVideo             |
-|  a   |     1    |   No  | removeNpcAtTrigger    |
-|  b   |     0    |   No  | revive                |
-|  c   |     2    |   No  | lookAtTrigger         |
-|  d   |     1    |   No  | ifTriggerIsEnabled    |
-|  e   |     1    |   No  | playSound             |
-|  f   |     2    |  Yes  | playInArena           |
-|  g   |     1    |   No  | startActorEffect      |
-|  h   |     0    |   No  | endActorEffect        |
-|  i   |     1    |  Yes  | createSceneObjects    |
-|  j   |     1    |   No  | evolveWizForm         |
-|  k   |     1    |   No  | removeBehavior        |
-|  l   |     2    |   No  | unlockDoor            |
-|  m   |     0    |   No  | endGame               |
-|  n   |     3    |   No  | defaultDeck           |
-|  o   |     3    |   No  | subGame               |
-|  p   |     3    |   No  | modifyEffect          |
-|  q   |     2    |   No  | playPlayerAnimation   |
-|  s   |     1    |   No  | playAmyVoice          |
-|  r   |     3    |   No  | createDynamicModel    |
-|  t   |     2    |   No  | deploySound           |
-|  u   |     1    |   No  | givePlayerPresent     |
-|  7   |     0    |   No  | endIf                 |
+| Opcode | Name | Max args | Stops | Action |
+| :---: | --- | :---: | :---: | --- |
+| <code>!</code> | [`say`](script%20commands/say.md) | 2 | No | Show dialogue |
+| <code>C</code> | `setModel` | 1 | No | single arg is name of [AED file](../resources/AED.md) |
+| <code>&quot;</code> | `choice` | 2 | No | Add an answer |
+| <code>#</code> | `waitForUser` | 0 | Yes | Wait for input |
+| <code>$</code> | `label` | 1 | No | single arg is numeric label identifier, used with goto command |
+| <code>&amp;</code> | [`setCamera`](script%20commands/setCamera.md) | 1 | No | Move the camera |
+| <code>%</code> | `exit` | 0 | Yes | End the script |
+| <code>&#x27;</code> | [`wizform`](script%20commands/wizform.md) | 3 | No | Add a fairy to the team |
+| <code>(</code> | [`spell`](script%20commands/spell.md) | 3 | No | Assign a spell |
+| <code>8</code> | `else` | 0 | No | [see control flow](#control-flow), sometimes refered as "item" |
+| <code>)</code> | `changeWaypoint` | 2 | Yes | Change waypoint |
+| <code>*</code> | [`fight`](script%20commands/fight.md) | 2 | Yes | Start a duel |
+| <code>+</code> | [`lookAtPlayer`](script%20commands/lookAtPlayer.md) | 2 | Yes | Turn toward the player |
+| <code>,</code> | `changeDatabase` | 1 | No | NPC changes its database row (single fb0x05 UID argument) permanently |
+| <code>-</code> | [`removeNpc`](script%20commands/removeNpc.md) | 0 | No | Remove this NPC |
+| <code>.</code> | `catchWizform` | 0 | Yes | Catch a fairy |
+| <code>0</code> | `killPlayer` | 0 | Yes | Defeat the player |
+| <code>5</code> | `tradingCurrency` | 1 | No | sets the currency item by single fb0x04 UID argument |
+| <code>2</code> | `tradingItem` | 2 | No | adds a buyable item with a price (first arg) and a fb0x04 UID argument |
+| <code>3</code> | `tradingSpell` | 2 | No | adds a buyable spell with a price (first arg) and a fb0x03 UID argument |
+| <code>4</code> | `tradingWizform` | 2 | No | adds a buyable fairy with a price (first arg) and a fb0x01 UID argument |
+| <code>1</code> | [`givePlayerCards`](script%20commands/givePlayerCards.md) | 3 | No | Give an item, spell or fairy |
+| <code>B</code> | [`setupGambling`](script%20commands/setupGambling.md) | 3 | No | Add lottery outcomes |
+| <code>6</code> | [`ifPlayerHasCards`](script%20commands/ifPlayerHasCards.md) | 3 | No | Check inventory or team |
+| <code>@</code> | [`ifPlayerHasSpecials`](script%20commands/ifPlayerHasSpecials.md) | 2 | No | Check a special condition |
+| <code>=</code> | `ifTriggerIsActive` | 1 | No | Check trigger activity |
+| <code>9</code> | [`removePlayerCards`](script%20commands/removePlayerCards.md) | 3 | No | Remove inventory entries |
+| <code>:</code> | `moveSystem` | 2 | Yes | Select movement mode |
+| <code>?</code> | `movementSpeed` | 1 | No | Sets the movement speed to a tenth of the single numerical parameter |
+| <code>;</code> | [`modifyWizform`](script%20commands/modifyWizform.md) | 2 | No | Modify the selected fairy |
+| <code>&lt;</code> | `lockUserInput` | 1 | No | Control player input |
+| <code>&gt;</code> | `modifyTrigger` | 3 | No | Change a trigger |
+| <code>A</code> | `playAnimation` | 2 | Yes | Play an animation |
+| <code>D</code> | `ifIsWizform` | 1 | No | Check fairy type |
+| <code>E</code> | `startPrelude` | 0 | Yes | Start the prelude |
+| <code>F</code> | `npcWizFormEscapes` | 0 | Yes | Let the NPC fairy escape |
+| <code>G</code> | `dance` | 1 | No | Dance |
+| <code>H</code> | `setGlobal` | 2 | No | Set a global variable |
+| <code>I</code> | `beginIf_global` | 2 | No | Check a global variable |
+| <code>J</code> | `talk` | 2 | No | Start a conversation |
+| <code>K</code> | `goto` | 1 | No | Jump to a label |
+| <code>L</code> | `gotoRandomLabel` | 2 | No | Choose a random label |
+| <code>M</code> | `ask` | 3 | No | Ask a question |
+| <code>N</code> | `chafferWizForms` | 3 | No | Negotiate a fairy trade |
+| <code>O</code> | `setNpcType` | 1 | No | Set NPC type |
+| <code>P</code> | `deployNpcAtTrigger` | 2 | No | Place an NPC at a trigger |
+| <code>Q</code> | `delay` | 1 | Yes | Wait |
+| <code>R</code> | `gotoLabelByRandom` | 2 | No | Branch at random |
+| <code>S</code> | `ifCloseToWaypoint` | 1 | No | Check distance to a waypoint |
+| <code>T</code> | `removeWizForms` | 0 | No | Remove fairies |
+| <code>U</code> | `ifNpcModifierHasValue` | 1 | No | Check an NPC modifier |
+| <code>V</code> | `setNpcModifier` | 3 | No | Set an NPC modifier |
+| <code>W</code> | `defaultWizForm` | 3 | No | Select a fairy from a group |
+| <code>X</code> | `idle` | 0 | Yes | Enter idle state |
+| <code>Y</code> | `ifPlayerIsClose` | 1 | No | Check distance to player |
+| <code>Z</code> | `ifNumberOfNpcsIs` | 2 | No | Check NPC count |
+| <code>[</code> | `startEffect` | 2 | No | Start an effect |
+| <code>&#92;</code> | `setTalkLabels` | 3 | No | Set dialogue labels |
+| <code>]</code> | `setCollision` | 1 | No | Set collision behavior |
+| <code>^</code> | `tradeWizform` | 1 | No | Trade a fairy |
+| <code>_</code> | `createDynamicItems` | 3 | No | Create dynamic items |
+| <code>&#96;</code> | `playVideo` | 1 | Yes | Play a video |
+| <code>a</code> | `removeNpcAtTrigger` | 1 | No | Remove NPC at trigger |
+| <code>b</code> | `revive` | 0 | No | Revive |
+| <code>c</code> | `lookAtTrigger` | 2 | No | Turn toward a trigger |
+| <code>d</code> | `ifTriggerIsEnabled` | 1 | No | Check whether a trigger is enabled |
+| <code>e</code> | `playSound` | 1 | No | Play a sound |
+| <code>f</code> | `playInArena` | 2 | Yes | Play in an arena |
+| <code>g</code> | `startActorEffect` | 1 | No | Start an actor effect |
+| <code>h</code> | `endActorEffect` | 0 | No | End an actor effect |
+| <code>i</code> | `createSceneObjects` | 1 | Yes | Create scene objects |
+| <code>j</code> | `evolveWizForm` | 1 | No | Evolve a fairy |
+| <code>k</code> | `removeBehavior` | 1 | No | Remove a behavior. Studio uses `removeBehaviour` |
+| <code>l</code> | `unlockDoor` | 2 | No | Unlock a door |
+| <code>m</code> | `endGame` | 0 | No | End the game |
+| <code>n</code> | `defaultDeck` | 3 | No | Set up the default team |
+| <code>o</code> | `subGame` | 3 | No | Start a minigame |
+| <code>p</code> | `modifyEffect` | 3 | No | Modify an effect |
+| <code>q</code> | `playPlayerAnimation` | 2 | No | Play a player animation |
+| <code>s</code> | `playAmyVoice` | 1 | No | Play Amy’s voice |
+| <code>r</code> | `createDynamicModel` | 3 | No | Create a dynamic model |
+| <code>t</code> | `deploySound` | 2 | No | Place a sound source |
+| <code>u</code> | `givePlayerPresent` | 1 | No | Give the player a present |
+| <code>7</code> | `endIf` | 0 | No | End a conditional block |

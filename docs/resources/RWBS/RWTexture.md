@@ -1,4 +1,6 @@
-# RWTexture (0x0006)
+# RWTexture {#rwtexture-0x0006}
+
+<div class="zz-meta"><span>Section ID <code>0x0006</code></span></div>
 
 `A texture section is used to store identifying information about a texture and it's alpha layer.` - [gtamodding](http://www.gtamodding.com/wiki/Texture_(RW_Section))
 

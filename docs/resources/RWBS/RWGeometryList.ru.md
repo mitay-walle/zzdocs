@@ -1,4 +1,6 @@
-# RWGeometryList (0x001A) {#rwgeometrylist-0x001a}
+# RWGeometryList {#rwgeometrylist-0x001a}
+
+<div class="zz-meta"><span>Код секции <code>0x001A</code></span></div>
 
 Входит в [[RWClump]] и содержит собственную структуру [[RWStruct]] и набор секций [[RWGeometry]].
 

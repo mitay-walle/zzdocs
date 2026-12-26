@@ -1,4 +1,6 @@
-# RWFrameList (0x000E) {#rwframelist-0x000e}
+# RWFrameList {#rwframelist-0x000e}
+
+<div class="zz-meta"><span>Код секции <code>0x000E</code></span></div>
 
 Список фреймов (узлов сцены). В исходном описании отмечена связь с [[RWAtomic]].
 

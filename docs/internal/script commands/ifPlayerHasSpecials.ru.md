@@ -1,6 +1,8 @@
 # ifPlayerHasSpecials {#ifplayerhasspecials}
 
-Команда [ветвления](../Scripts.md#control-flow) `ifPlayerHasSpecials` (`@`) принимает тип условия и числовой аргумент `arg`.
+<div class="zz-meta"><span>Код команды <code>@</code></span><span>Аргументы <code>2</code></span><span>Остановка <code>Нет</code></span></div>
+
+Команда [ветвления](../Scripts.md#control-flow) `ifPlayerHasSpecials` принимает тип условия и числовой аргумент `arg`.
 
 ## Типы условий {#condition-types}
 

@@ -1,5 +1,7 @@
 # spell
 
+<div class="zz-meta"><span>Opcode <code>(</code></span><span>Max args <code>3</code></span><span>Stops <code>No</code></span></div>
+
 `spell` take three numeric parameters, adds a spell to the inventory and assigns the spell to a specific spell slot of a fairy in the deck.
 It can only be used with NPCs.
 
@@ -10,5 +12,3 @@ Its parameters are:
 3. The ID of the spell
 
 > Keep in mind that this does not check for active/passive spells, you should only put active spells into slots 0 and 2 and only put passive spells into slots 1 and 3!
-
-Its short form is `(`

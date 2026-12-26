@@ -1,4 +1,6 @@
-# RWAnimationPLG (0x0108)
+# RWAnimationPLG {#rwanimationplg-0x0108}
+
+<div class="zz-meta"><span>Section ID <code>0x0108</code></span></div>
 
 The RWAnimationPLG section is the most confusing section of all, not much of it is understood at the moment.
 

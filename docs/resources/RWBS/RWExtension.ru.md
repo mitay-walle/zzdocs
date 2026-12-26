@@ -1,4 +1,6 @@
-# RWExtension (0x0003) {#rwextension-0x0003}
+# RWExtension {#rwextension-0x0003}
+
+<div class="zz-meta"><span>Код секции <code>0x0003</code></span></div>
 
 Контейнер секций плагинов RenderWare. В отличие от остальных списков, не требует содержательной вложенной секции [[RWStruct]].
 

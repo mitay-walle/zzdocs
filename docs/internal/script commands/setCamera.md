@@ -1,9 +1,10 @@
 # setCamera
 
+<div class="zz-meta"><span>Opcode <code>&amp;</code></span><span>Max args <code>1</code></span><span>Stops <code>No</code></span></div>
+
 `setCamera` takes only a single numeric parameter, which determines where the camera should be located.
 As this command is only allowed for [scriptsystem implementation](../Scripts.md#implementations) 1 and 3, therefore there is always a Npc to reference.
 
-Its single-character version is `&`
 
 | Value | Description |
 |:-----:|-------------|

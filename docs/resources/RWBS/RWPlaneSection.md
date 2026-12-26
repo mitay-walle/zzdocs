@@ -1,4 +1,6 @@
-# RWPlaneSection (0x000A)
+# RWPlaneSection {#rwplanesection-0x000a}
+
+<div class="zz-meta"><span>Section ID <code>0x000A</code></span></div>
 
 The plane section section presumably stores information about a dividing plane of a world (as ZanZarah uses Binary Space Partition) and thus usually has one or two [[RWAtomicSection]] or other plane sections as childs.
 

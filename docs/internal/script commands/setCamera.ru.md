@@ -1,6 +1,8 @@
 # setCamera {#setcamera}
 
-Команда `setCamera` (`&`) принимает одно число. В [интерпретаторах 1 и 3](../Scripts.md#implementations) камера может ссылаться на текущего NPC. XX обозначает номер триггера [CameraPosition](../Triggers.md#cameraposition).
+<div class="zz-meta"><span>Код команды <code>&amp;</code></span><span>Аргументы <code>1</code></span><span>Остановка <code>Нет</code></span></div>
+
+Команда `setCamera` принимает одно число. В [интерпретаторах 1 и 3](../Scripts.md#implementations) камера может ссылаться на текущего NPC. XX обозначает номер триггера [CameraPosition](../Triggers.md#cameraposition).
 
 | Код | Положение камеры |
 | --- | --- |

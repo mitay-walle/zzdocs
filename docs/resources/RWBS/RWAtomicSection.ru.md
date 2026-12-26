@@ -1,4 +1,6 @@
-# RWAtomicSection (0x0009) {#rwatomicsection-0x0009}
+# RWAtomicSection {#rwatomicsection-0x0009}
+
+<div class="zz-meta"><span>Код секции <code>0x0009</code></span></div>
 
 Фрагмент геометрии мира. Обычно вложен в [[RWPlaneSection]], а через неё в [[RWWorld]]. См. [разбор формата](https://github.com/kabbi/zanzarah-tools/blob/master/bsp-parser.coffee#L180).
 

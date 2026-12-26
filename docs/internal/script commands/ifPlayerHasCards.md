@@ -1,12 +1,13 @@
 # ifPlayerHasCards
 
+<div class="zz-meta"><span>Opcode <code>6</code></span><span>Max args <code>3</code></span><span>Stops <code>No</code></span></div>
+
 `ifPlayerHasCards` is a [control flow command](../Scripts.md#control-flow) that skips based on whether the player has certain items and/or a minimum number of them. The command takes three numerical parameters:
 
 1. Count of cards (see below)
 2. The type of the card (see [CardId](../CardId.md))
 3. The id of the card
 
-Its short form is `6`.
 
 ## Count
 

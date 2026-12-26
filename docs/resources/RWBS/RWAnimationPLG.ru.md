@@ -1,4 +1,6 @@
-# RWAnimationPLG (0x0108) {#rwanimationplg-0x0108}
+# RWAnimationPLG {#rwanimationplg-0x0108}
+
+<div class="zz-meta"><span>Код секции <code>0x0108</code></span></div>
 
 Назначение секции исследовано частично. Она встречается внутри [[RWClump]] и в расширениях [[RWExtension]] списка [[RWFrameList]].
 

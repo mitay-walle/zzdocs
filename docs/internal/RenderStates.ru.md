@@ -2,7 +2,7 @@
 
 Движок применяет одно из 70 состояний перед отрисовкой объекта. Незаданные свойства сохраняют прежние значения. На отдельных этапах полный набор параметров по умолчанию сбрасывает предыдущие настройки. Некоторые состояния совпадают. Возможно, их исходные имена утрачены при компиляции.
 
-|  | Имя | TexAddressU | TexAddressV | TexPerspective | TexFilter | ZTest | ZWrite | ShadeMode | SrcBlend | DstBlend | FogType | Fog | VertexAlpha | FogColor | FogDensity | ZFunc | AlphaFunc | AlphaRef | ZBias | AlphaTest |
+| ID | Имя | TexAddressU | TexAddressV | TexPerspective | TexFilter | ZTest | ZWrite | ShadeMode | SrcBlend | DstBlend | FogType | Fog | VertexAlpha | FogColor | FogDensity | ZFunc | AlphaFunc | AlphaRef | ZBias | AlphaTest |
 |:-----:|:-----|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 | def | *без названия* | Wrap | Wrap | True | MipLinear | True | True | Gouraud | SrcAlpha | InvSrcAlpha | Linear | True | True | 254,230,184,0 | 0.1 | LessEqual | GreaterEqual | 0.0823529 | 0 | True |
 | 0 | *без названия* | Clamp | Clamp | - | - | True | True | - | One | One | - | - | True | - | - | - | - | - | - | - |

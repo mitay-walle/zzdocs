@@ -1,4 +1,6 @@
-# RWMorphPLG (0x0105) {#rwmorphplg-0x0105}
+# RWMorphPLG {#rwmorphplg-0x0105}
+
+<div class="zz-meta"><span>Код секции <code>0x0105</code></span></div>
 
 Небольшое расширение [[RWExtension]] геометрии [[RWGeometry]]. Точное назначение неизвестно.
 

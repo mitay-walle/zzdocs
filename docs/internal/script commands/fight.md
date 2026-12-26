@@ -1,5 +1,7 @@
 # fight
 
+<div class="zz-meta"><span>Opcode <code>*</code></span><span>Max args <code>2</code></span><span>Stops <code>Yes</code></span></div>
+
 `fight` takes two numeric parameters and starts a duel. The parameters determine the arena the duel will take place in and whether the fight is against a single or multiple enemies.
 It can only be triggered as part of a dialog interaction.
 
@@ -8,7 +10,10 @@ Its parameters are:
 1. The scene ID of the arena or `-1` (see below)
 2. `0` for single enemy, `1` for multiple enemies
 
-Its short form is `*`
+
+~~~text title="Single opponent, arena 23"
+*.23.0
+~~~
 
 ## Multiple enemies
 

@@ -1,5 +1,7 @@
 # modifyWizform
 
+<div class="zz-meta"><span>Opcode <code>;</code></span><span>Max args <code>2</code></span><span>Stops <code>No</code></span></div>
+
 `modifyWizform` changes the fairy it was triggered on in some way determined by its parameters. It can only be used in item scripts.
 
 Its parameters are:
@@ -23,5 +25,3 @@ Its parameters are:
 |    16    | Revive             | Revives the fairy and heals a third of the max HP |
 |    17    | Fill Mana          | Sets the mana of every spell to max |
 |    18    | Rename             | Renames a fairy |
-
-Its short-form is `:`.

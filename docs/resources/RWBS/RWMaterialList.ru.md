@@ -1,4 +1,6 @@
-# RWMaterialList (0x0008) {#rwmateriallist-0x0008}
+# RWMaterialList {#rwmateriallist-0x0008}
+
+<div class="zz-meta"><span>Код секции <code>0x0008</code></span></div>
 
 Список материалов [[RWMaterial]] для [[RWGeometry]] или [[RWWorld]].
 

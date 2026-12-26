@@ -6,7 +6,7 @@ At various stages during the rendering a default state is applied which has a fu
 
 Many states are equal, pointing towards a semantic name that was lost during compilation.
 
-|  | Name | TexAddressU | TexAddressV | TexPerspective | TexFilter | ZTest | ZWrite | ShadeMode | SrcBlend | DstBlend | FogType | Fog | VertexAlpha | FogColor | FogDensity | ZFunc | AlphaFunc | AlphaRef | ZBias | AlphaTest |
+| ID | Name | TexAddressU | TexAddressV | TexPerspective | TexFilter | ZTest | ZWrite | ShadeMode | SrcBlend | DstBlend | FogType | Fog | VertexAlpha | FogColor | FogDensity | ZFunc | AlphaFunc | AlphaRef | ZBias | AlphaTest |
 |:-----:|:-----|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 | def | *no name yet* | Wrap | Wrap | True | MipLinear | True | True | Gouraud | SrcAlpha | InvSrcAlpha | Linear | True | True | 254,230,184,0 | 0.1 | LessEqual | GreaterEqual | 0.0823529 | 0 | True |
 | 0 | *no name yet* | Clamp | Clamp | - | - | True | True | - | One | One | - | - | True | - | - | - | - | - | - | - |

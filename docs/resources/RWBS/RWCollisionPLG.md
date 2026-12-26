@@ -1,4 +1,6 @@
-# RWCollisionPLG (0x011D)
+# RWCollisionPLG {#rwcollisionplg-0x011d}
+
+<div class="zz-meta"><span>Section ID <code>0x011D</code></span></div>
 
 The RWCollisionPLG section should obviously store collision data and can be found as [[RWExtension]] childs of [RWAtomicSection]()s.
 

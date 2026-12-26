@@ -1,4 +1,6 @@
-# RWClump (0x0010)
+# RWClump {#rwclump-0x0010}
+
+<div class="zz-meta"><span>Section ID <code>0x0010</code></span></div>
 
 `A Clump is a container for a Frame hierarchy to which Atomics, Lights and Cameras are attached.` - [gtamodding](http://www.gtamodding.com/wiki/RpClump)
 

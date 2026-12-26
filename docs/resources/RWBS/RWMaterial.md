@@ -1,4 +1,6 @@
-# RWMaterial (0x0007)
+# RWMaterial {#rwmaterial-0x0007}
+
+<div class="zz-meta"><span>Section ID <code>0x0007</code></span></div>
 
 This section stores information about how the geometry should look like.
 

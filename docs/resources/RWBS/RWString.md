@@ -1,4 +1,6 @@
-# RWString (0x0002)
+# RWString {#rwstring-0x0002}
+
+<div class="zz-meta"><span>Section ID <code>0x0002</code></span></div>
 
 The string section is used to store a single string, whose size is determined by the section size.
 

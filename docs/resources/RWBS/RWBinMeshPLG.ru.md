@@ -1,4 +1,6 @@
-# RWBinMeshPLG (0x050E) {#rwbinmeshplg-0x050e}
+# RWBinMeshPLG {#rwbinmeshplg-0x050e}
+
+<div class="zz-meta"><span>Код секции <code>0x050E</code></span></div>
 
 Расширение [[RWGeometry]] или [[RWAtomicSection]] внутри [[RWExtension]]. В версии ZanZarah для DirectX индексы занимают 32 бита. Вариант RenderWare для OpenGL использует 16 бит.
 

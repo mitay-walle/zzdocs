@@ -1,5 +1,7 @@
 # givePlayerCards
 
+<div class="zz-meta"><span>Opcode <code>1</code></span><span>Max args <code>3</code></span><span>Stops <code>No</code></span></div>
+
 `givePlayerCards` takes three numerical parameters and adds a number of cards to the players inventory. Fairies are processed especially for starting spells and level.
 
 The parameters are:
@@ -8,7 +10,6 @@ The parameters are:
 2. The type of the cards (see [CardId](../CardId.md))
 3. The ID of the cards
 
-Its short form is `1`.
 
 ## Fairy (based on v1.010)
 

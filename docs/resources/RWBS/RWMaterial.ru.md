@@ -1,4 +1,6 @@
-# RWMaterial (0x0007) {#rwmaterial-0x0007}
+# RWMaterial {#rwmaterial-0x0007}
+
+<div class="zz-meta"><span>Код секции <code>0x0007</code></span></div>
 
 Параметры внешнего вида геометрии. Обычно входит в [[RWMaterialList]].
 

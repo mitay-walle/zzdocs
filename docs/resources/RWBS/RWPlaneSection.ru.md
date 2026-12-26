@@ -1,4 +1,6 @@
-# RWPlaneSection (0x000A) {#rwplanesection-0x000a}
+# RWPlaneSection {#rwplanesection-0x000a}
+
+<div class="zz-meta"><span>Код секции <code>0x000A</code></span></div>
 
 Плоскость разделения пространства в BSP. Вложенные секции описывают части геометрии [[RWAtomicSection]] или следующие плоскости разделения.
 

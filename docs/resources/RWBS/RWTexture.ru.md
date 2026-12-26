@@ -1,4 +1,6 @@
-# RWTexture (0x0006) {#rwtexture-0x0006}
+# RWTexture {#rwtexture-0x0006}
+
+<div class="zz-meta"><span>Код секции <code>0x0006</code></span></div>
 
 Входит в [[RWMaterial]]. Одна или две секции [[RWString]] задают имена файлов цветовой текстуры и альфа-канала.
 

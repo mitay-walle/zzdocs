@@ -1,4 +1,6 @@
-# RWWorld (0x000B)
+# RWWorld {#rwworld-0x000b}
+
+<div class="zz-meta"><span>Section ID <code>0x000B</code></span></div>
 
 The RWWorld section stores header information for the world geometry and is the root section of [BSP files](../BSP.md). The format was described by [kabbi](https://github.com/kabbi/zanzarah-tools/blob/master/bsp-parser.coffee#L101).
 

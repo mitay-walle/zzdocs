@@ -1,4 +1,6 @@
-# RWWorld (0x000B) {#rwworld-0x000b}
+# RWWorld {#rwworld-0x000b}
+
+<div class="zz-meta"><span>Код секции <code>0x000B</code></span></div>
 
 Корневая секция [BSP](../BSP.md) с заголовком геометрии мира. См. [описание kabbi](https://github.com/kabbi/zanzarah-tools/blob/master/bsp-parser.coffee#L101).
 

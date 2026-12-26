@@ -1,4 +1,6 @@
-# RWMaterialList (0x0008)
+# RWMaterialList {#rwmateriallist-0x0008}
+
+<div class="zz-meta"><span>Section ID <code>0x0008</code></span></div>
 
 The material list section stores one or many [[RWMaterial]] sections.
 

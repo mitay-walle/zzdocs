@@ -44,6 +44,10 @@ markdown_extensions:
       base_url: ''
       end_url: '.md'
   - attr_list
+  - md_in_html
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
   - pymdownx.highlight
   - pymdownx.superfences
   - toc:
@@ -52,6 +56,9 @@ markdown_extensions:
 
 nav:
   - Home: index.md
+  - Modding:
+      - modding/index.md
+      - modding/balm.md
   - Scripts:
       - internal/Scripts.md
       - Script commands:
@@ -142,3 +149,9 @@ nav:
       - resources/DFF.md
       - resources/SKA.md
   - History: Status.md
+
+extra_css:
+  - assets/reference.css
+extra_javascript:
+  - path: assets/terms.js
+    type: module

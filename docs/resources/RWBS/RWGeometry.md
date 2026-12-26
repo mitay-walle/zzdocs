@@ -1,4 +1,6 @@
-# RWGeometry (0x000F)
+# RWGeometry {#rwgeometry-0x000f}
+
+<div class="zz-meta"><span>Section ID <code>0x000F</code></span></div>
 
 This section stores geometric data of models.
 

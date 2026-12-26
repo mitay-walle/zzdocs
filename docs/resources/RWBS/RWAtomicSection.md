@@ -1,4 +1,6 @@
-# RWAtomicSection (0x0009)
+# RWAtomicSection {#rwatomicsection-0x0009}
+
+<div class="zz-meta"><span>Section ID <code>0x0009</code></span></div>
 
 This section is used to define a piece of the world geometry, it is usually child of a [[RWPlaneSection]] and propagated through other [[RWPlaneSection]] to a [[RWWorld]] section.
 

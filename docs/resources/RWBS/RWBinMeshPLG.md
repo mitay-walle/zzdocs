@@ -1,4 +1,6 @@
-# RWBinMeshPLG (0x050E)
+# RWBinMeshPLG {#rwbinmeshplg-0x050e}
+
+<div class="zz-meta"><span>Section ID <code>0x050E</code></span></div>
 
 `The Bin Mesh plugin holds an optimized representation of the model topology. Triangles are grouped together into Meshes by their Material and stored as triangle strips when the rpGEOMETRYTRISTRIP flag (0x1) is set in the Geometry, otherwise as triangle lists.` -  [gtamodding](http://www.gtamodding.com/wiki/Bin_Mesh_PLG_(RW_Section))
 

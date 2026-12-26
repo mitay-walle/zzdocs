@@ -1,4 +1,6 @@
-# RWSkinPLG (0x0116)
+# RWSkinPLG {#rwskinplg-0x0116}
+
+<div class="zz-meta"><span>Section ID <code>0x0116</code></span></div>
 
 The RWSkinPLG section describes the bones of an actor and how these react with the vertices of the model mesh. It is usually found as [[RWExtension]] child of a [[RWAtomic]] section.
 

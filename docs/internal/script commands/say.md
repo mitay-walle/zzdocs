@@ -1,5 +1,7 @@
 # say
 
+<div class="zz-meta"><span>Opcode <code>!</code></span><span>Max args <code>2</code></span><span>Stops <code>No</code></span></div>
+
 The script command `say` is allowed when triggering NPCs and takes two parameters:
 
 - A foreign key to a [dialog row](../../resources/FBS/fb0x06.md)
@@ -11,5 +13,3 @@ When executed the text in the [dialog row](../../resources/FBS/fb0x06.md) is dis
 2. a voice sample is played
 
 The voice sample may come from the `Voice` column in the [dialog row](../../resources/FBS/fb0x06.md), but it isn't used in the original database. Alternatively the game appends at random a number between 1 and 3 to the model name and plays thereby choosen sample.
-
-Its short form is `!`.

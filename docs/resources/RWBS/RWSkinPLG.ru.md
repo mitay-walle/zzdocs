@@ -1,4 +1,6 @@
-# RWSkinPLG (0x0116) {#rwskinplg-0x0116}
+# RWSkinPLG {#rwskinplg-0x0116}
+
+<div class="zz-meta"><span>Код секции <code>0x0116</code></span></div>
 
 Связи костей скелета с вершинами меша. Обычно входит в [[RWExtension]] объекта [[RWAtomic]]. Форматы из [GTA Modding](http://www.gtamodding.com/wiki/Skin_PLG_(RW_Section)) и [парсера kabbi](https://github.com/kabbi/zanzarah-tools/blob/master/dff-parser.coffee#L288) несовместимы. Ниже приведён вариант kabbi.
 

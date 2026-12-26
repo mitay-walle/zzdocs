@@ -1,4 +1,6 @@
-# RWAtomic (0x0014) {#rwatomic-0x0014}
+# RWAtomic {#rwatomic-0x0014}
+
+<div class="zz-meta"><span>Код секции <code>0x0014</code></span></div>
 
 Секция [[RWAtomic]] внутри [[RWClump]] связывает фрейм и геометрию модели DFF. Обычно содержит [[RWStruct]]. См. [GTA Modding](http://www.gtamodding.com/wiki/Atomic_(RW_Section)).
 

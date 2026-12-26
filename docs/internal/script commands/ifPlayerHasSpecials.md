@@ -1,11 +1,12 @@
 # ifPlayerHasSpecials
 
+<div class="zz-meta"><span>Opcode <code>@</code></span><span>Max args <code>2</code></span><span>Stops <code>No</code></span></div>
+
 `ifPlayerHasSpecials` is a [control flow command](../Scripts.md#control-flow) that skips based on some special conditions that probably were built as-needed during development. It takes two numerical parameters:
 
 1. The type of condition (see below)
 2. Some argument
 
-The short-form is `@`.
 
 ## Condition types
 

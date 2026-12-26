@@ -1,6 +1,8 @@
 # ifPlayerHasCards {#ifplayerhascards}
 
-Команда [ветвления](../Scripts.md#control-flow) `ifPlayerHasCards` (`6`) принимает количество `count`, [тип](../CardId.md) и ID.
+<div class="zz-meta"><span>Код команды <code>6</code></span><span>Аргументы <code>3</code></span><span>Остановка <code>Нет</code></span></div>
+
+Команда [ветвления](../Scripts.md#control-flow) `ifPlayerHasCards` принимает количество `count`, [тип](../CardId.md) и ID.
 
 ## Количество {#count}
 
