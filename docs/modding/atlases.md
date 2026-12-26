@@ -61,6 +61,12 @@ Two mods can both name a fairy `fern`. The `forest` and `meadow` prefixes keep t
 
 Disable the first mod and the second fairy keeps frame 77. Restore the first mod and reverse their order. Both fairies keep their portraits.
 
+## Fairies and Spheres {#fairies-and-spheres}
+
+At deployment, Foundation builds the `HLP003T.BMP` help page for Global Mod. The arrows show transformations from [item use scripts](../resources/FBS/fb0x04.md). Fairy names follow the game language. Item icons come from the final [`ITM000` atlas](#sheets).
+
+[![Global Mod · Fairies and Spheres](../assets/global-fairies-spheres-en.png){ width="560" loading="lazy" }](../assets/global-fairies-spheres-en.png)
+
 ## Elemental effectiveness chart {#balance}
 
 At deployment Foundation redraws `HLP004T.BMP` from the current [damage balance](../internal/Spell%20Damage.md#formula). The `ClassF` multiplier for each pair of elements sets the cell color. Values above 1 give green, below 1 red and exactly 1 black. Labels come from the selected language.
