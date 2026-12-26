@@ -1,6 +1,6 @@
 # События и квесты {#events}
 
-В `handlers` укажите событие, UID цели и [исходный скрипт в `expected`](#expected).
+В [`handlers`](json.md#handlers) укажите событие, UID цели и [исходный скрипт в `expected`](#expected).
 
 | Событие | Когда | Команды |
 |---|---|---|

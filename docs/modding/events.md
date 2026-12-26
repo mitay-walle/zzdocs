@@ -1,6 +1,6 @@
 # Events and quests {#events}
 
-In `handlers`, specify the event, target UID and [original script in `expected`](#expected).
+In [`handlers`](json.md#handlers), specify the event, target UID and [original script in `expected`](#expected).
 
 | Event | Timing | Commands |
 |---|---|---|

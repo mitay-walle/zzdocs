@@ -59,6 +59,7 @@ nav:
       - modding/fomod.md
       - modding/studio.md
       - modding/foundation.md
+      - modding/json.md
       - modding/records.md
       - modding/merge.md
       - modding/events.md
