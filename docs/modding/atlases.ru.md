@@ -63,9 +63,9 @@
 
 ## Феи и шары {#fairies-and-spheres}
 
-При деплое Foundation собирает страницу справки `HLP003T.BMP` для Global Mod. Стрелки показывают превращения из скриптов применения [предметов](../resources/FBS/fb0x04.md). Имена фей зависят от языка игры, а значки предметов берутся из итогового [атласа `ITM000`](#sheets).
+При деплое Foundation собирает страницу игровой справки `HLP003T.BMP`. Стрелки показывают превращения из скриптов применения [предметов](../resources/FBS/fb0x04.md). Имена фей зависят от языка игры, а значки предметов берутся из итогового [атласа `ITM000`](#sheets).
 
-[![Global Mod · Феи и шары](../assets/global-fairies-spheres.png){ width="560" loading="lazy" }](../assets/global-fairies-spheres.png)
+[![Феи и шары](../assets/global-fairies-spheres.png){ width="560" loading="lazy" }](../assets/global-fairies-spheres.png)
 
 ## Таблица эффективности стихий {#balance}
 

@@ -63,9 +63,9 @@ Disable the first mod and the second fairy keeps frame 77. Restore the first mod
 
 ## Fairies and Spheres {#fairies-and-spheres}
 
-At deployment, Foundation builds the `HLP003T.BMP` help page for Global Mod. The arrows show transformations from [item use scripts](../resources/FBS/fb0x04.md). Fairy names follow the game language. Item icons come from the final [`ITM000` atlas](#sheets).
+At deployment, Foundation builds the in-game help page `HLP003T.BMP`. The arrows show transformations from [item use scripts](../resources/FBS/fb0x04.md). Fairy names follow the game language. Item icons come from the final [`ITM000` atlas](#sheets).
 
-[![Global Mod · Fairies and Spheres](../assets/global-fairies-spheres-en.png){ width="560" loading="lazy" }](../assets/global-fairies-spheres-en.png)
+[![Fairies and Spheres](../assets/global-fairies-spheres-en.png){ width="560" loading="lazy" }](../assets/global-fairies-spheres-en.png)
 
 ## Elemental effectiveness chart {#balance}
 
