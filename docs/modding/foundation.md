@@ -18,4 +18,4 @@ Modding Foundation exposes game data and rules through external files. Authors d
 
 In the [potion mod](index.md#source), an `ItemUsed` handler adds 5 HP. At deployment the compiler inserts the command before the original 20 HP heal. With [two subscribers](balm.md), the game applies both bonuses and runs the original heal once.
 
-Install and enable Foundation in Vortex alongside the mods that depend on it. [ZanZarah Studio](https://www.nexusmods.com/zanzarahthehiddenportal/mods/8) is optional for authors who want a visual editor.
+Install and enable Foundation in Vortex alongside the mods that depend on it. [ZanZarah Studio](studio.md) is optional for authors who want a visual editor.

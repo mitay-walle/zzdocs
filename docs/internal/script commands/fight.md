@@ -51,3 +51,5 @@ The second argument selects opponents. The arena scene determines whether an esc
 On Steam build 743506, a dialogue duel started from an NPC placement of type 3 can reach the retreat camera with world trigger index `-1`. This can cause an invalid read in the camera getter (`0x40717C`) or its caller (`0x469759`). For such a duel, select an arena without an Escape trigger. Changing the opponent count alone does not resolve the missing world trigger.
 
 Retreat is separate from the [NPC victory and defeat events](../../resources/FBS/fb0x05.md). Check the placement and the world trigger context before attributing a failure to the camera.
+
+[Crash on retreat (ZZ001)](../../modding/crashes.md#scripts)

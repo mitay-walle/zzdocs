@@ -57,11 +57,14 @@ nav:
   - Home: index.md
   - Modding:
       - modding/index.md
+      - modding/studio.md
       - modding/foundation.md
       - modding/atlases.md
       - modding/saves.md
       - modding/balm.md
       - modding/principles.md
+      - modding/crashes.md
+      - modding/logging.md
   - Scripts:
       - internal/Scripts.md
       - Script commands:

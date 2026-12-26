@@ -6,7 +6,7 @@ Make the Small Healing Potion restore **25 HP instead of 20**. Use the base Stea
 
 === "In Studio"
 
-    1. Open **Script IDE** in an empty project. Search for UID `23173793` and select **Small Healing Potion**.
+    1. Open **Script IDE** in an empty [ZanZarah Studio](studio.md) project. Search for UID `23173793` and select **Small Healing Potion**.
     2. Change `modifyWizform.0.20` to `modifyWizform.0.25`. Press Ctrl+S to save the script.
 
         [![Search by UID and edit the healing amount](../assets/search-en.png)](../assets/search-en.png)

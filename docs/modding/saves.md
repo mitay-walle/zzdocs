@@ -27,7 +27,7 @@ Start with a save that has never used `journey`. This example assumes no autosav
 
 **Without Studio.** Look for a new or updated `Save/_0000.zmod` beside [`_0000.dat`](../resources/DAT.md). The number identifies the slot. Keep both files together when moving a save.
 
-**In Studio.** Open **Deployment → Saved mod data**. Hover over `script.journey` to see the keys `loads` and `saves`.
+**In [Studio](studio.md).** Open **Deployment → Saved mod data**. Hover over `script.journey` to see the keys `loads` and `saves`.
 
 [![Slot 0000 and two journey keys](../assets/state-en.png)](../assets/state-en.png)
 

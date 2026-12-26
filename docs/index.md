@@ -6,7 +6,9 @@ hide:
 
 # ZanZarah reference {#zanzarah-knowledge-base}
 
-**Modding** · [First mod](modding/index.md) · [Foundation](modding/foundation.md) · [Atlases](modding/atlases.md) · [Save data](modding/saves.md) · [Two mods](modding/balm.md) · [Principles](modding/principles.md)
+**Modding** · [First mod](modding/index.md) · [Studio](modding/studio.md) · [Foundation](modding/foundation.md) · [Atlases](modding/atlases.md) · [Save data](modding/saves.md) · [Two mods](modding/balm.md) · [Principles](modding/principles.md)
+
+**Diagnostics** · [Game crashes](modding/crashes.md) · [Logging](modding/logging.md)
 
 **Scripts** · [Commands](internal/Scripts.md#commands) · [NPC events](resources/FBS/fb0x05.md) · [Dialogue](resources/FBS/fb0x06.md) · [Duels](internal/script%20commands/fight.md)
 

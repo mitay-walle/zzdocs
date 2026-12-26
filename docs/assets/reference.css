@@ -137,3 +137,12 @@ body[data-md-color-scheme="slate"] {
   font: .59rem/1.3 var(--md-code-font);
   text-align: right;
 }
+
+/* Compare the same frames at the same scale on narrow screens. */
+.md-typeset table:not([class]):has(img[src$="/atlas-before.png"]) :is(th,td) {
+  width: 50%;
+  max-width: none;
+}
+.md-typeset #files + p + .md-typeset__scrollwrap table:not([class]) td:first-child {
+  max-width: none;
+}
