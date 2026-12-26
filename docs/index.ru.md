@@ -10,6 +10,8 @@ hide:
 
 **Диагностика** · [Вылеты игры](modding/crashes.md) · [Логирование](modding/logging.md)
 
+**Мультиплеер** · [Игра по коду](multiplayer/index.md) · [Проблемы с подключением](multiplayer/connection.md) · [Сетевой протокол](multiplayer/protocol.md) · [Бой и задержка](multiplayer/combat.md)
+
 **Скрипты** · [Команды](internal/Scripts.md#commands) · [События NPC](resources/FBS/fb0x05.md) · [Диалоги](resources/FBS/fb0x06.md) · [Дуэли](internal/script%20commands/fight.md)
 
 **База данных** · [Феи](resources/FBS/fb0x01.md) · [Заклинания](resources/FBS/fb0x03.md) · [Предметы](resources/FBS/fb0x04.md) · [CardId](internal/CardId.md)

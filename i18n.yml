@@ -17,6 +17,7 @@ plugins:
             Home: Главная
             Engine: Движок
             Modding: Моддинг
+            Multiplayer: Мультиплеер
             Scripts: Скрипты
             Database: База данных
             Scenes: Сцены

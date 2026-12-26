@@ -10,6 +10,8 @@ hide:
 
 **Diagnostics** · [Game crashes](modding/crashes.md) · [Logging](modding/logging.md)
 
+**Multiplayer** · [Play by code](multiplayer/index.md) · [Connection problems](multiplayer/connection.md) · [Network protocol](multiplayer/protocol.md) · [Combat and latency](multiplayer/combat.md)
+
 **Scripts** · [Commands](internal/Scripts.md#commands) · [NPC events](resources/FBS/fb0x05.md) · [Dialogue](resources/FBS/fb0x06.md) · [Duels](internal/script%20commands/fight.md)
 
 **Database** · [Fairies](resources/FBS/fb0x01.md) · [Spells](resources/FBS/fb0x03.md) · [Items](resources/FBS/fb0x04.md) · [CardId](internal/CardId.md)

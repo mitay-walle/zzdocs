@@ -69,6 +69,11 @@ nav:
       - modding/principles.md
       - modding/crashes.md
       - modding/logging.md
+  - Multiplayer:
+      - multiplayer/index.md
+      - multiplayer/connection.md
+      - multiplayer/protocol.md
+      - multiplayer/combat.md
   - Scripts:
       - internal/Scripts.md
       - Script commands:
