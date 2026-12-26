@@ -23,6 +23,8 @@ Paths starting with `System` are relative to the game folder.
 
 The Vortex journal is at `%LOCALAPPDATA%\Vortex\ZanZarah\runtime.jsonl`. Check `runtime.jsonl.1` if the session started before the last rotation.
 
+Each [placeholder](saves.md#inspect) produces one `missing-resource` warning per deployment. The `id` field holds the full string ID and `uid` holds the game UID.
+
 ## Command history in Studio {#commands}
 
 Open **Script IDE** in [ZanZarah Studio](studio.md).

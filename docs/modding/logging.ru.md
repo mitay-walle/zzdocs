@@ -23,6 +23,8 @@
 
 Журнал Vortex хранится в `%LOCALAPPDATA%\Vortex\ZanZarah\runtime.jsonl`. Если начало сеанса уже перешло в предыдущий файл, проверьте `runtime.jsonl.1`.
 
+При деплое каждая [замена отключённого объекта](saves.md#inspect) даёт одно предупреждение `missing-resource`. В `id` указан полный строковый ID, в `uid` игровой UID.
+
 ## История команд в Studio {#commands}
 
 Откройте **Script IDE** в [ZanZarah Studio](studio.md).

@@ -12,7 +12,7 @@ Modding Foundation exposes game data and rules through external files. Authors d
 | [Subscribe to an event](events.md) | Run commands on item use, NPC interaction, model setup or victory. |
 | [Edit a scene](scenes.md) | Add a location, move an object or link an NPC to a trigger. |
 | [Replace a sprite](atlases.md) | The compiler fits the PNG into its atlas frame. |
-| [Save progress](saves.md) | `state` rules write values to the character’s `.zmod` file. |
+| [Save progress](saves.md) | Foundation stores string IDs and links NPCs to spawn points in `.zmod`. |
 | [Add a setting](localization.md#settings) | Define a toggle and translate its label. |
 
 ## Event example {#events}

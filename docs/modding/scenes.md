@@ -40,4 +40,4 @@ Here `0` selects the speaker. The command [moves the existing NPC](../internal/S
 
 In `Models_v3` and `FOModels_v4`, key `35:0` means the first occurrence of model ID 35 in the original section. For [collectible objects](crashes.md#data), set `pickupFrom`.
 
-Keep `localId` stable across updates. If the character is in a location from a disabled mod, enable that mod before [loading the save](saves.md#recovery).
+Keep `localId` stable across updates to preserve [NPC state in the scene](saves.md#npc). If the character is in a location from a disabled mod, enable that mod before [loading the save](saves.md#recovery).

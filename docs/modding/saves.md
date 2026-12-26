@@ -1,49 +1,60 @@
-# Mod with save data {#save-data}
+# Mods and saves {#save-data}
 
-This mod counts loads and saves for each character.
+When the player saves, the game writes numeric UIDs to [`_0000.dat`](../resources/DAT.md). [Modding Foundation](foundation.md) stores [string IDs from mods](records.md#mod-id) in the matching `_0000.zmod`. The number identifies the save slot.
 
-[Download journey.zan.json](../assets/journey.zan.json){ download }
+## Items, fairies and spells {#lifecycle}
 
-~~~json title="journey.zan.json"
---8<-- "docs/assets/journey.zan.json"
-~~~
+The `forest` mod adds an item, a fairy and a spell. When the player has them in their inventory, Foundation records their identities in `foundation.resources`.
 
-The `modId` value `journey` identifies this mod. Foundation stores `loads` and `saves` under `script.journey` in the `.zmod` file. Keep this ID across updates to continue counting.
-
-Install a ZIP containing only `journey.zan.json` at its root in Vortex. Enable the mod and [Modding Foundation](foundation.md). The ZanZarah extension compiles the rules into `Configs/ZanState.rules`.
-
-## What persists {#lifecycle}
-
-Start with a save that has never used `journey`. This example assumes no autosaves between steps.
-
-| Action | `loads` | `saves` |
-|---|---:|---:|
-| Load the character | 1 | 0 |
-| Save to a new slot | 1 | 1 |
-| Restart and load the new slot | 2 | 1 |
-| Save again | 2 | 2 |
-
-`LoadGame` updates memory. Quitting without saving loses the increment. `Saving` includes autosaves. A failed save rolls back its increment.
-
-## `state` rules {#rules}
-
-| Event | Runs |
+| In the inventory | String ID in `.zmod` |
 |---|---|
-| `NewGame` | When creating a character |
-| `LoadGame` | After loading a slot |
-| `Saving` | Before writing a slot, including autosaves |
+| Item | `forest:item:seed` |
+| Fairy | `forest:fairy:fern` |
+| Spell | `forest:spell:roots` |
 
-Choose `set` (assign) or `add` (increment) for each rule. Values are signed 32-bit integers. Missing keys read as zero. Rules run in source order. The condition `"when": {"key": "loads", "equals": 1}` checks this mod’s own counter.
+If an update assigns the fairy a different numeric UID, Foundation can find it by `forest:fairy:fern`. The fairy keeps its experience. Keep `modId` and `localId` stable across updates to preserve this link.
 
-## Where to check {#inspect}
+## NPCs and quest progress in a scene {#npc}
 
-**Without Studio.** Look for a new or updated `Save/_0000.zmod` beside [`_0000.dat`](../resources/DAT.md). The number identifies the slot.
+A mod adds `forest:npc:keeper` to the [scene](scenes.md#links) `vanilla:scene:sc_2411` at the spawn point `forest:trigger:sc_2411.keeper`.
 
-**In [Studio](studio.md).** Open **Deployment → Saved mod data**. Hover over `script.journey` to see the keys `loads` and `saves`.
+The quest script changes the NPC’s state after giving the reward. The game records that change in `.dat` for this scene and spawn point. Foundation links the change to the NPC and its placement in `.zmod`. Another placement of the same NPC in a different scene has its own state.
 
-[![Slot 0000 and two journey keys](../assets/state-en.png)](../assets/state-en.png)
+After loading, the script checks the saved stage and skips the reward if already claimed. A different NPC assigned the old trigger number does not inherit that progress.
 
-`×2` means two keys. Studio displays their names.
+### Read the quest stage {#rules}
+
+In the [Swamp Goblin example](events.md#reward), `quest.key` names the key `tiralin`. Foundation copies the quest stage to this key on load and save. In `state` rules, `"when": {"key": "tiralin", "equals": 3}` checks whether the player has claimed the reward.
+
+## Placeholders for disabled mods {#inspect}
+
+During deployment, Vortex creates placeholders for objects from disabled mods listed in `.zmod`.
+
+| Object | What the player sees |
+|---|---|
+| Item | A stack with a `!` icon and the mod name |
+| Fairy | A `!` icon in the party or storage |
+| Spell | A `!` icon in the inventory or on the fairy |
+| NPC | A character at the original location without the quest or rewards |
+
+Hover over `!` to see the full ID, such as `forest:item:seed`. Approach an NPC to see its ID overhead. Search for the same ID in the `missing-resource` warnings in the [Vortex journal](logging.md#files).
+
+<div class="zz-gallery" markdown="1">
+
+[![Fairy and item placeholders in the inventory](../assets/save-inventory.jpg)](../assets/save-inventory.jpg)
+**Fairy and item**
+
+[![Spell placeholder equipped by a fairy](../assets/save-spells.jpg)](../assets/save-spells.jpg)
+**Equipped spell**
+
+[![NPC placeholder to Amy’s right](../assets/save-npc.jpg)](../assets/save-npc.jpg)
+**NPC placeholder to Amy’s right**
+
+</div>
+
+Vortex remembers the NPC spawn point when you deploy with the mod enabled. The NPC placeholder only appears if the original scene is present and unchanged.
+
+Enable the mod again. After deployment, the game resolves the original objects by their string IDs. Keep `modId`, object IDs and spawn point IDs stable across updates.
 
 ## Transfer and recovery {#recovery}
 
@@ -56,6 +67,4 @@ Choose `set` (assign) or `add` (increment) for each rule. Values are signed 32-b
 
 Move the files for one slot together. Disabling a mod preserves its keys in `.zmod`.
 
-If a saved fairy, item or spell is unavailable, Foundation offers to create a separate copy. The copy keeps unavailable instances in `foundation.dormant`. Enable the original mod and load the copy with its matching `.zmod`. An occupied index or an existing item stack can delay recovery. Fairies return to storage.
-
-Hover over an entry in **Saved mod data**. `×` means the row is missing. `≠` means the saved [CardId](../internal/CardId.md) differs. The inventory index distinguishes instances of the same record.
+If a placeholder cannot be created, Foundation offers a separate recovery copy. Its `.zmod` keeps the missing objects’ data. Enable the mod and load the copy to restore them.
