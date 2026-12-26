@@ -1,6 +1,6 @@
 # Your first ZanZarah mod {#modding-principles}
 
-Make the Small Healing Potion restore **25 HP instead of 20**. Use the base Steam campaign `743506`, Vortex with the ZanZarah extension and Modding Foundation enabled.
+Make the Small Healing Potion restore **25 HP instead of 20**. Use the base Steam campaign `743506`, Vortex with the ZanZarah extension and [Modding Foundation](foundation.md) enabled.
 
 ## Choose one method {#source}
 
@@ -15,8 +15,6 @@ Make the Small Healing Potion restore **25 HP instead of 20**. Use the base Stea
 
         [![Before and after the edit, 20 and 25 HP](../assets/diff-en.png)](../assets/diff-en.png)
 
-    The resulting `small-heal-1.0.0.zip` replaces the entire [item](../resources/FBS/fb0x04.md) use script. If two mods replace it, the last one in Vortex wins.
-
 === "Without Studio"
 
     [Download small-heal.events.json](../assets/small-heal.events.json){ download }
@@ -29,10 +27,16 @@ Make the Small Healing Potion restore **25 HP instead of 20**. Use the base Stea
 
     Put the JSON at the root of `small-heal.zip`. This version can [stack with a second bonus](balm.md).
 
-## Install and test {#install}
+## Install {#install}
 
-Close the game. Install **one** of the archives in Vortex, enable it and click **Deploy Mods**. Disable other potion mods for this test.
+1. Close the game.
+2. Install one of the two archives in Vortex.
+3. Enable `small-heal`.
+4. Click **Deploy Mods**.
 
-**Test.**{#verification} Use a Small Healing Potion on a fairy with 30 out of 60 HP. Expect **55 out of 60**. Disable the mod, deploy again and reload the same save from before the heal. Expect **50 out of 60**.
+## Test {#verification}
 
-[Mod with save data →](saves.md) · [Two mods, one balm](balm.md) · [Principles](principles.md)
+1. Launch the game.
+2. Choose a conscious fairy missing at least 25 HP.
+3. Use a Small Healing Potion.
+4. Check that the fairy recovered **25 HP**.

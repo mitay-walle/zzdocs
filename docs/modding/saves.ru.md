@@ -8,7 +8,7 @@
 --8<-- "docs/assets/journey.zan.json"
 ~~~
 
-Установите ZIP с одним `journey.zan.json` в корне через Vortex. Включите мод и Modding Foundation, затем нажмите **Deploy Mods**. Расширение ZanZarah соберёт правила в `Configs/ZanState.rules`.
+Установите ZIP с одним `journey.zan.json` в корне через Vortex. Включите мод и [Modding Foundation](foundation.md), затем нажмите **Deploy Mods**. Расширение ZanZarah соберёт правила в `Configs/ZanState.rules`.
 
 ## Что запомнит игра {#lifecycle}
 

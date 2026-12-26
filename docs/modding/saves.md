@@ -8,7 +8,7 @@
 --8<-- "docs/assets/journey.zan.json"
 ~~~
 
-Install a ZIP containing only `journey.zan.json` at its root in Vortex. Enable the mod and Modding Foundation, then click **Deploy Mods**. The ZanZarah extension compiles the rules into `Configs/ZanState.rules`.
+Install a ZIP containing only `journey.zan.json` at its root in Vortex. Enable the mod and [Modding Foundation](foundation.md), then click **Deploy Mods**. The ZanZarah extension compiles the rules into `Configs/ZanState.rules`.
 
 ## What persists {#lifecycle}
 

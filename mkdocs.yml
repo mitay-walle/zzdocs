@@ -57,6 +57,8 @@ nav:
   - Home: index.md
   - Modding:
       - modding/index.md
+      - modding/foundation.md
+      - modding/atlases.md
       - modding/saves.md
       - modding/balm.md
       - modding/principles.md

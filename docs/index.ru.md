@@ -6,7 +6,7 @@ hide:
 
 # Справочник ZanZarah {#zanzarah-knowledge-base}
 
-**Моддинг** · [Первый мод](modding/index.md) · [Сохранения](modding/saves.md) · [Два мода](modding/balm.md) · [Принципы](modding/principles.md)
+**Моддинг** · [Первый мод](modding/index.md) · [Foundation](modding/foundation.md) · [Атласы](modding/atlases.md) · [Сохранения](modding/saves.md) · [Два мода](modding/balm.md) · [Принципы](modding/principles.md)
 
 **Скрипты** · [Команды](internal/Scripts.md#commands) · [События NPC](resources/FBS/fb0x05.md) · [Диалоги](resources/FBS/fb0x06.md) · [Дуэли](internal/script%20commands/fight.md)
 
