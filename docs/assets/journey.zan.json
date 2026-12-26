@@ -1,0 +1,8 @@
+{
+  "version": 1,
+  "modId": "journey",
+  "state": [
+    {"event": "LoadGame", "key": "loads", "add": 1},
+    {"event": "Saving", "key": "saves", "add": 1}
+  ]
+}

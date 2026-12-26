@@ -4,7 +4,7 @@ The small balm heals 20 HP. Two mods add 5 and 10 HP for a total of **35 HP**.
 
 ## Create the second mod {#source}
 
-1. Keep the [first mod](index.md) enabled. Copy its JSON to `extra-heal.events.json`.
+1. Disable the Studio replacement. Enable the [first mod](index.md) from the “Without Studio” tab. Copy [its source](../assets/small-heal.events.json){ download } to `extra-heal.events.json`.
 2. Change only the two values below. Leave `expected` unchanged because both mods check the original balm.
 
 | Field | First mod | Second mod |

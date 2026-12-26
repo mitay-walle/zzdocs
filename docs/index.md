@@ -6,7 +6,7 @@ hide:
 
 # ZanZarah reference {#zanzarah-knowledge-base}
 
-**Modding** · [First mod](modding/index.md) · [Two mods](modding/balm.md) · [Principles](modding/principles.md)
+**Modding** · [First mod](modding/index.md) · [Save data](modding/saves.md) · [Two mods](modding/balm.md) · [Principles](modding/principles.md)
 
 **Scripts** · [Commands](internal/Scripts.md#commands) · [NPC events](resources/FBS/fb0x05.md) · [Dialogue](resources/FBS/fb0x06.md) · [Duels](internal/script%20commands/fight.md)
 

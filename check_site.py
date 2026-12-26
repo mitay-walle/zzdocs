@@ -23,6 +23,8 @@ class Page(HTMLParser):
             self.lang = attrs.get("lang")
         if tag == "link" and attrs.get("rel") == "canonical":
             self.canonical = attrs["href"]
+        if tag == "img" and attrs.get("src"):
+            self.links.append(attrs["src"])
         if tag == "a" and attrs.get("href"):
             if "hreflang" in attrs:
                 self.alternates[attrs["hreflang"]] = attrs["href"]
@@ -59,7 +61,7 @@ def check(site):
             if target.netloc != urlsplit(base).netloc or target.scheme not in ("http", "https"):
                 continue
             key = unquote(target.path).removeprefix(urlsplit(base).path)
-            if key.endswith(".events.json") and (site / key).is_file() and not target.fragment:
+            if key.endswith((".events.json", ".zan.json", ".png")) and (site / key).is_file() and not target.fragment:
                 continue
             if key not in pages or target.fragment and unquote(target.fragment) not in pages[key].ids:
                 errors.add(f"{path} -> {href}")
