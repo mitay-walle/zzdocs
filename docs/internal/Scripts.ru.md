@@ -38,10 +38,10 @@
 | <code>-</code> | [`removeNpc`](script%20commands/removeNpc.md) | 0 | Нет | Удалить текущего NPC |
 | <code>.</code> | `catchWizform` | 0 | Да | Поймать фею |
 | <code>0</code> | `killPlayer` | 0 | Да | Завершить бой поражением игрока |
-| <code>5</code> | `tradingCurrency` | 1 | Нет | Задать валюту по UID из fb0x04 |
-| <code>2</code> | `tradingItem` | 2 | Нет | Цена и UID предмета из fb0x04 |
-| <code>3</code> | `tradingSpell` | 2 | Нет | Цена и UID заклинания из fb0x03 |
-| <code>4</code> | `tradingWizform` | 2 | Нет | Цена и UID феи из fb0x01 |
+| <code>5</code> | `tradingCurrency` | 1 | Нет | Валюта магазина, [числовой UID предмета](../resources/FBS/fb0x04.md#order) |
+| <code>2</code> | `tradingItem` | 2 | Нет | Цена и [числовой UID предмета](../resources/FBS/fb0x04.md#order) |
+| <code>3</code> | `tradingSpell` | 2 | Нет | Цена и [числовой UID заклинания](../resources/FBS/fb0x03.md#order) |
+| <code>4</code> | `tradingWizform` | 2 | Нет | Цена и [числовой UID феи](../resources/FBS/fb0x01.md#order) |
 | <code>1</code> | [`givePlayerCards`](script%20commands/givePlayerCards.md) | 3 | Нет | Выдать предмет, заклинание или фею |
 | <code>B</code> | [`setupGambling`](script%20commands/setupGambling.md) | 3 | Нет | Добавить варианты выигрыша |
 | <code>6</code> | [`ifPlayerHasCards`](script%20commands/ifPlayerHasCards.md) | 3 | Нет | Проверить инвентарь или команду |

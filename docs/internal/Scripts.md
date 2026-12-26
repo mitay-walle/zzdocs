@@ -38,10 +38,10 @@ On Steam build 743506 the parser at `0x48EE7B` reads the first byte of the token
 | <code>-</code> | [`removeNpc`](script%20commands/removeNpc.md) | 0 | No | Remove this NPC |
 | <code>.</code> | `catchWizform` | 0 | Yes | Catch a fairy |
 | <code>0</code> | `killPlayer` | 0 | Yes | Defeat the player |
-| <code>5</code> | `tradingCurrency` | 1 | No | sets the currency item by single fb0x04 UID argument |
-| <code>2</code> | `tradingItem` | 2 | No | adds a buyable item with a price (first arg) and a fb0x04 UID argument |
-| <code>3</code> | `tradingSpell` | 2 | No | adds a buyable spell with a price (first arg) and a fb0x03 UID argument |
-| <code>4</code> | `tradingWizform` | 2 | No | adds a buyable fairy with a price (first arg) and a fb0x01 UID argument |
+| <code>5</code> | `tradingCurrency` | 1 | No | Currency item, [numeric UID](../resources/FBS/fb0x04.md#order) |
+| <code>2</code> | `tradingItem` | 2 | No | Price and [numeric UID](../resources/FBS/fb0x04.md#order) |
+| <code>3</code> | `tradingSpell` | 2 | No | Price and [numeric UID](../resources/FBS/fb0x03.md#order) |
+| <code>4</code> | `tradingWizform` | 2 | No | Price and [numeric UID](../resources/FBS/fb0x01.md#order) |
 | <code>1</code> | [`givePlayerCards`](script%20commands/givePlayerCards.md) | 3 | No | Give an item, spell or fairy |
 | <code>B</code> | [`setupGambling`](script%20commands/setupGambling.md) | 3 | No | Add lottery outcomes |
 | <code>6</code> | [`ifPlayerHasCards`](script%20commands/ifPlayerHasCards.md) | 3 | No | Check inventory or team |

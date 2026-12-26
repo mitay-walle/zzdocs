@@ -6,13 +6,14 @@
 
 === "В Studio"
 
-    1. В Vortex откройте **Tools** и [запустите ZanZarah Studio Portable](studio.md#setup).
-    2. В пустом проекте откройте **Script IDE**. В поиске введите UID `23173793` и выберите «Малый бальзам».
-    3. Замените `modifyWizform.0.20` на `modifyWizform.0.25`. Сохраните скрипт клавишами Ctrl+S.
+    1. Установите [ZanZarah Studio с Nexus Mods](https://www.nexusmods.com/zanzarahthehiddenportal/mods/8).
+    2. Запустите Studio через [Vortex → ZanZarah → Tools → ZanZarah Studio Portable](studio.md#setup).
+    3. В пустом проекте откройте **Script IDE**. В поиске введите [числовой UID](../resources/FBS/fb0x04.md#order) `23173793` и выберите «Малый бальзам».
+    4. Замените `modifyWizform.0.20` на `modifyWizform.0.25`. Сохраните скрипт клавишами Ctrl+S.
 
         [![Поиск по UID и новая величина лечения](../assets/search-ru.png)](../assets/search-ru.png)
 
-    4. Откройте **Finalize mod**. Введите `small-heal` в поле **Mod ID**. Проверьте, что изменилась только одна строка, и нажмите **Собрать ZIP**.
+    5. Откройте **Finalize mod**. Введите `small-heal` в поле **Mod ID**. Проверьте, что изменилась только одна строка, и нажмите **Собрать ZIP**.
 
         [![Сравнение скриптов перед сборкой, 20 и 25 HP](../assets/diff-ru.png)](../assets/diff-ru.png)
 

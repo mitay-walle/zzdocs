@@ -2,13 +2,10 @@
 
 ## First launch {#setup}
 
-1. Install [ZanZarah Studio from Nexus Mods](https://www.nexusmods.com/zanzarahthehiddenportal/mods/8) through Vortex.
-2. In Vortex, select **ZanZarah** and open **Tools**.
-3. Click **▶** to the right of **ZanZarah Studio Portable**.
+1. Install [ZanZarah Studio from Nexus Mods](https://www.nexusmods.com/zanzarahthehiddenportal/mods/8).
+2. Open **Vortex → ZanZarah → Tools** and click **▶** beside **ZanZarah Studio Portable**.
 
     [![Vortex Tools and the ZanZarah Studio Portable launch button](../assets/vortex-studio.png)](../assets/vortex-studio.png)
-
-Vortex passes the game path automatically. If you run `Studio.exe` directly, select the ZanZarah folder containing `Data` and `System`.
 
 ## Studio windows {#windows}
 
@@ -24,7 +21,7 @@ Compare HP, speed and evolution in the [fairy table](../resources/FBS/fb0x01.md)
 
 [![Fairy book](../assets/studio-book-en.jpg)](../assets/studio-book-en.jpg)
 **Fairy book**<br>
-Find a fairy by name or UID. Choose the tile shown before capture. A boss crown changes only the artwork.
+Find a fairy by name or [numeric UID](../resources/FBS/fb0x01.md#order). Choose the tile shown before capture. A boss crown changes only the artwork.
 
 [![Script IDE](../assets/studio-scripts-en.jpg)](../assets/studio-scripts-en.jpg)
 **Script IDE**<br>

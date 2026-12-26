@@ -9,6 +9,6 @@ Its parameters are:
 
 1. The deck slot of the fairy (0-4 incl.)
 2. The spell slot (0-3 incl.)
-3. The ID of the spell
+3. [Spell ID](../../resources/FBS/fb0x03.md#order)
 
 > Keep in mind that this does not check for active/passive spells, you should only put active spells into slots 0 and 2 and only put passive spells into slots 1 and 3!

@@ -6,13 +6,14 @@ Make the Small Healing Potion restore **25 HP instead of 20**. Use the base Stea
 
 === "In Studio"
 
-    1. In Vortex, open **Tools** and [launch ZanZarah Studio Portable](studio.md#setup).
-    2. Open **Script IDE** in an empty project. Search for UID `23173793` and select **Small Healing Potion**.
-    3. Change `modifyWizform.0.20` to `modifyWizform.0.25`. Press Ctrl+S to save the script.
+    1. Install [ZanZarah Studio from Nexus Mods](https://www.nexusmods.com/zanzarahthehiddenportal/mods/8).
+    2. Launch Studio from [Vortex → ZanZarah → Tools → ZanZarah Studio Portable](studio.md#setup).
+    3. Open **Script IDE** in an empty project. Search for [numeric UID](../resources/FBS/fb0x04.md#order) `23173793` and select **Small Healing Potion**.
+    4. Change `modifyWizform.0.20` to `modifyWizform.0.25`. Press Ctrl+S to save the script.
 
         [![Search by UID and edit the healing amount](../assets/search-en.png)](../assets/search-en.png)
 
-    4. Open **Finalize mod**. Enter `small-heal` under **Mod ID**. Check that only one line changed and click **Build mod ZIP**.
+    5. Open **Finalize mod**. Enter `small-heal` under **Mod ID**. Check that only one line changed and click **Build mod ZIP**.
 
         [![Before and after the edit, 20 and 25 HP](../assets/diff-en.png)](../assets/diff-en.png)
 

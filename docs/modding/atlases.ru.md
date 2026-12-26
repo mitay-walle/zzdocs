@@ -20,7 +20,7 @@
 }
 ~~~
 
-1. Сборщик находит малый бальзам в [таблице предметов](../resources/FBS/fb0x04.md) по UID `23173793`.
+1. Сборщик находит малый бальзам в [таблице предметов](../resources/FBS/fb0x04.md) по [числовому UID](../resources/FBS/fb0x04.md#order) `23173793`.
 2. Из старших 16 бит итогового [CardId](../internal/CardId.md) предмета получает номер кадра.
 3. Подгоняет спрайт под место в атласе.
 
@@ -28,8 +28,8 @@
 
 | Фея | [Формат поля `uid`](records.md#identity) | Пример |
 |---|---|---|
-| Из оригинальной игры | UID, 8 шестнадцатеричных цифр | `57A6D0A0` |
-| Добавлена модом | Строка `modId:fairy:localId` | `forest:fairy:fern` |
+| Изменить фею в vanilla | [Числовой UID](../resources/FBS/fb0x01.md#order) | `57A6D0A0` |
+| Добавить фею в моде | [Строковый ID](records.md#mod-id) `modId:fairy:localId` | `forest:fairy:fern` |
 
 Для новой феи укажите один и тот же `uid` в `database.add` и `icons`. При деплое Vortex назначит игровой UID. Кадр в `WIZ000T.BMP` определяется номером феи из `CardId`.
 

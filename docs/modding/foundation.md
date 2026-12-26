@@ -8,7 +8,7 @@ Modding Foundation exposes game data and rules through external files. Authors d
 
 | Task | How it works |
 |---|---|
-| [Add a record](records.md) | Vortex maps a string ID to an in-game UID and merges changes to different fields. |
+| [Edit or add a record](records.md) | Vortex maps a string ID to an in-game UID and merges changes to different fields. |
 | [Subscribe to an event](events.md) | Run commands on item use, NPC interaction, model setup or victory. |
 | [Edit a scene](scenes.md) | Add a location, move an object or link an NPC to a trigger. |
 | [Replace a sprite](atlases.md) | The compiler fits the PNG into its atlas frame. |

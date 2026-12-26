@@ -20,7 +20,7 @@ Place `balm-icon.zan.json` and the `icons` folder containing `balm.png` at the r
 }
 ~~~
 
-1. The compiler looks up UID `23173793` in the [item table](../resources/FBS/fb0x04.md).
+1. The compiler looks up [numeric UID](../resources/FBS/fb0x04.md#order) `23173793` in the [item table](../resources/FBS/fb0x04.md).
 2. It reads the frame number from the upper 16 bits of the merged item [CardId](../internal/CardId.md).
 3. Fits the sprite into its slot in the atlas.
 
@@ -28,8 +28,8 @@ Place `balm-icon.zan.json` and the `icons` folder containing `balm.png` at the r
 
 | Fairy | [`uid` format](records.md#identity) | Example |
 |---|---|---|
-| Base game | UID, 8 hexadecimal digits | `57A6D0A0` |
-| Added by a mod | String `modId:fairy:localId` | `forest:fairy:fern` |
+| Edit a vanilla fairy | [Numeric UID](../resources/FBS/fb0x01.md#order) | `57A6D0A0` |
+| Add a mod fairy | [String ID](records.md#mod-id) `modId:fairy:localId` | `forest:fairy:fern` |
 
 For a new fairy, use the same `uid` in `database.add` and `icons`. Vortex assigns the in-game UID at deployment. The fairy number in `CardId` selects the frame in `WIZ000T.BMP`.
 
