@@ -1,4 +1,4 @@
-site_name: ZanZarah Knowledge Base
+site_name: ZZWiki · ZanZarah
 plugins:
   - search:
       lang: [en, ru]
@@ -12,7 +12,7 @@ plugins:
         - locale: ru
           name: Русский
           build: true
-          site_name: База знаний ZanZarah
+          site_name: ZZWiki · ZanZarah
           nav_translations:
             Home: Главная
             Engine: Движок

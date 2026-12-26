@@ -1,7 +1,7 @@
 INHERIT: i18n.yml
-site_url: https://mitay-walle.github.io/zzdocs/
-repo_url: https://github.com/mitay-walle/zzdocs
-repo_name: mitay-walle/zzdocs
+site_url: https://mitay-walle.github.io/zzwiki/
+repo_url: https://github.com/mitay-walle/zzwiki
+repo_name: mitay-walle/zzwiki
 edit_uri: edit/master/docs/
 theme:
   name: material

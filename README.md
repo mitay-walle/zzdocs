@@ -1,6 +1,6 @@
-# ZanZarah Knowledge Base
+# ZZWiki · ZanZarah
 
-[Read the ZanZarah Knowledge Base](https://mitay-walle.github.io/zzdocs/) · [Читать на русском](https://mitay-walle.github.io/zzdocs/ru/)
+[Read ZZWiki in English](https://mitay-walle.github.io/zzwiki/) · [Читать на русском](https://mitay-walle.github.io/zzwiki/ru/)
 
 This fork documents ZanZarah's file formats, scripting language and engine behavior, including findings from Steam build 743506. It builds on [Helco's original ZZDocs project](https://github.com/Helco/zzdocs).
 
