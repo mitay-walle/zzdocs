@@ -1,4 +1,5 @@
-site_name: Zanzarah Knowledge Base
+site_name: ZanZarah Knowledge Base
+site_url: https://mitay-walle.github.io/zzdocs/
 theme:
   name: 'material'
   custom_dir: 'custom_dir/'
