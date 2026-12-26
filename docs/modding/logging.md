@@ -25,6 +25,33 @@ The Vortex journal is at `%LOCALAPPDATA%\Vortex\ZanZarah\runtime.jsonl`. Check `
 
 Each [placeholder](saves.md#inspect) produces one `missing-resource` warning per deployment. The `id` field holds the full string ID and `uid` holds the game UID.
 
+## Sample session {#session}
+
+[Full Vortex session log](../assets/session.jsonl){ download } · [Crash report](../assets/Crash-session.txt){ download }
+
+One launch, 17 records in `runtime.jsonl`. Local paths are anonymized. Vortex uses UTC. This report uses UTC+3.
+
+**`ZanState.log`** · The inventory check passed for slot `0`.
+
+~~~text
+2026-12-20 03:46:39 event=6 slot=0 inventory verified
+~~~
+
+**`runtime.jsonl`** · Vortex found `Trace_0.log` after the game exited.
+
+~~~json
+{"time":"2026-12-20T00:46:55.839Z","event":"crash-check","since":1797727551604,"traces":["Trace_0.log"],"events":[]}
+~~~
+
+**`Crash-session.txt`** · The last commands match `script-context.steps` at the end of the log.
+
+~~~text
+03:46:46.204 · gotoRandomLabel.2.0 · Line 3 · 14282242
+03:46:46.204 · moveSystem.0.3 · Line 2 · 14282242
+~~~
+
+The last command was `moveSystem.0.3` on line 2 of script `14282242`. The report does not establish the cause of the crash.
+
 ## Command history in Studio {#commands}
 
 Open **Script IDE** in [ZanZarah Studio](studio.md).

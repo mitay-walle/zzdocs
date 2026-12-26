@@ -27,7 +27,7 @@ Make the Small Healing Potion restore **25 HP instead of 20**. Use the base camp
 
     On `ItemUsed` for item `23173793` the game [adds 5 HP](../internal/script%20commands/modifyWizform.md) before the original 20 HP heal. Change the last number in `modifyWizform.0.5` to adjust the bonus. Keep the original command and trailing `\n` in `expected`.
 
-    Put the JSON at the root of `small-heal.zip`. This version can [stack with a second bonus](balm.md).
+    Put the JSON at the root of `small-heal.zip`. This version can [stack with a second bonus](merge.md#two-mods-one-balm).
 
 ## Install {#install}
 

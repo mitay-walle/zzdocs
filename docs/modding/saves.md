@@ -28,7 +28,9 @@ In the [Swamp Goblin example](events.md#reward), `quest.key` names the key `tira
 
 ## Placeholders for disabled mods {#inspect}
 
-During deployment, Vortex creates placeholders for objects from disabled mods listed in `.zmod`.
+Placeholders let you keep playing the same save while a mod is temporarily disabled. You keep the mod’s items, fairies and spells even if you save again.
+
+During deployment, Vortex replaces missing objects from the disabled mod with placeholders if their IDs appear in the mod save file (`.zmod`). When you enable the mod again, the next deployment restores the original objects.
 
 | Object | What the player sees |
 |---|---|
@@ -54,7 +56,7 @@ Hover over `!` to see the full ID, such as `forest:item:seed`. Approach an NPC t
 
 Vortex remembers the NPC spawn point when you deploy with the mod enabled. The NPC placeholder only appears if the original scene is present and unchanged.
 
-Enable the mod again. After deployment, the game resolves the original objects by their string IDs. Keep `modId`, object IDs and spawn point IDs stable across updates.
+Keep `modId`, object IDs and spawn point IDs stable across updates.
 
 ## Transfer and recovery {#recovery}
 

@@ -11,4 +11,4 @@ hide:
 4. **Localize by key.**{#localization} Store names, [dialogue](../resources/FBS/fb0x06.md) and labels in the [language catalogue](localization.md). Preserve player preferences on update.
 5. **Check compatibility.**{#verification} Rebuild, deploy alongside another mod, play and reload a save. Disable one mod and check that the other still works.
 
-[Example of two mods changing one balm →](balm.md)
+[Example of two mods changing one balm →](merge.md#two-mods-one-balm)

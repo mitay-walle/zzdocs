@@ -6,7 +6,7 @@ hide:
 
 # ZanZarah reference {#zanzarah-knowledge-base}
 
-**Modding** · [First mod](modding/index.md) · [Studio](modding/studio.md) · [Foundation](modding/foundation.md) · [Atlases](modding/atlases.md) · [Save data](modding/saves.md) · [Two mods](modding/balm.md) · [Principles](modding/principles.md)
+**Modding** · [First mod](modding/index.md) · [Studio](modding/studio.md) · [Foundation](modding/foundation.md) · [Atlases](modding/atlases.md) · [Save data](modding/saves.md) · [Mod conflicts and merges](modding/merge.md) · [Principles](modding/principles.md)
 
 **Diagnostics** · [Game crashes](modding/crashes.md) · [Logging](modding/logging.md)
 

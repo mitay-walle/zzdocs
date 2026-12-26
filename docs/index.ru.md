@@ -6,7 +6,7 @@ hide:
 
 # Справочник ZanZarah {#zanzarah-knowledge-base}
 
-**Моддинг** · [Первый мод](modding/index.md) · [Studio](modding/studio.md) · [Foundation](modding/foundation.md) · [Атласы](modding/atlases.md) · [Сохранения](modding/saves.md) · [Два мода](modding/balm.md) · [Принципы](modding/principles.md)
+**Моддинг** · [Первый мод](modding/index.md) · [Studio](modding/studio.md) · [Foundation](modding/foundation.md) · [Атласы](modding/atlases.md) · [Сохранения](modding/saves.md) · [Конфликты и мерджи модов](modding/merge.md) · [Принципы](modding/principles.md)
 
 **Диагностика** · [Вылеты игры](modding/crashes.md) · [Логирование](modding/logging.md)
 

@@ -11,7 +11,7 @@ In `handlers`, specify the event, target UID and [original script in `expected`]
 
 `N` is a positive integer. In `say` use a [dialogue](../resources/FBS/fb0x06.md) UID. `NpcModelReady` allows one effect per NPC.
 
-Each mod can register one handler per `event` and `uid` pair. [Combined subscriptions](balm.md) run in Vortex order. The original script runs once.
+Each mod can register one handler per `event` and `uid` pair. [Combined subscriptions](merge.md#two-mods-one-balm) run in Vortex order. The original script runs once.
 
 ## One-time reward {#reward}
 

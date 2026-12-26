@@ -61,7 +61,7 @@ def check(site):
             if target.netloc != urlsplit(base).netloc or target.scheme not in ("http", "https"):
                 continue
             key = unquote(target.path).removeprefix(urlsplit(base).path)
-            if key.endswith((".events.json", ".zan.json", ".png", ".jpg")) and (site / key).is_file() and not target.fragment:
+            if key.endswith((".events.json", ".zan.json", ".jsonl", ".txt", ".png", ".jpg")) and (site / key).is_file() and not target.fragment:
                 continue
             if key not in pages or target.fragment and unquote(target.fragment) not in pages[key].ids:
                 errors.add(f"{path} -> {href}")

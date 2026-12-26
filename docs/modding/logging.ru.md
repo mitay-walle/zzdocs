@@ -25,6 +25,33 @@
 
 При деплое каждая [замена отключённого объекта](saves.md#inspect) даёт одно предупреждение `missing-resource`. В `id` указан полный строковый ID, в `uid` игровой UID.
 
+## Пример сеанса {#session}
+
+[Полный журнал сеанса Vortex](../assets/session.jsonl){ download } · [Отчёт о вылете](../assets/Crash-session.txt){ download }
+
+Один запуск, 17 записей в `runtime.jsonl`. Пути обезличены. Время в Vortex указано в UTC, в отчёте этого сеанса в UTC+3.
+
+**`ZanState.log`** · Проверка инвентаря в слоте `0` прошла успешно.
+
+~~~text
+2026-12-20 03:46:39 event=6 slot=0 inventory verified
+~~~
+
+**`runtime.jsonl`** · После выхода из игры Vortex нашёл `Trace_0.log`.
+
+~~~json
+{"time":"2026-12-20T00:46:55.839Z","event":"crash-check","since":1797727551604,"traces":["Trace_0.log"],"events":[]}
+~~~
+
+**`Crash-session.txt`** · Последние команды совпадают с `script-context.steps` в конце журнала.
+
+~~~text
+03:46:46.204 · gotoRandomLabel.2.0 · Line 3 · 14282242
+03:46:46.204 · moveSystem.0.3 · Line 2 · 14282242
+~~~
+
+Последней выполнилась `moveSystem.0.3` в строке 2 скрипта `14282242`. Сам отчёт не устанавливает причину вылета.
+
 ## История команд в Studio {#commands}
 
 Откройте **Script IDE** в [ZanZarah Studio](studio.md).

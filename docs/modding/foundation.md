@@ -17,6 +17,6 @@ Modding Foundation exposes game data and rules through external files. Authors d
 
 ## Event example {#events}
 
-In the [potion mod](index.md#source), an `ItemUsed` handler adds 5 HP. At deployment the compiler inserts the command before the original 20 HP heal. With [two subscribers](balm.md), the game applies both bonuses and runs the original heal once.
+In the [potion mod](index.md#source), an `ItemUsed` handler adds 5 HP. At deployment the compiler inserts the command before the original 20 HP heal. With [two subscribers](merge.md#two-mods-one-balm), the game applies both bonuses and runs the original heal once.
 
 Install and enable Foundation in Vortex alongside the mods that depend on it.
