@@ -17,6 +17,95 @@
 
 В Steam 743506 обработчик по адресу `0x48EE7B` читает первый байт до первой точки. В строке `#&.1006` сработает только ожидание. Для [смены камеры](script%20commands/setCamera.md) вынесите `&.1006` на отдельную строку.
 
+## Команды {#commands}
+
+| Код команды | Имя | Аргументы | Остановка | Действие |
+| :---: | --- | :---: | :---: | --- |
+| <code>!</code> | [`say`](script%20commands/say.md) | 2 | Нет | Вывести реплику |
+| <code>C</code> | `setModel` | 1 | Нет | Имя [модели](../resources/AED.md) |
+| <code>&quot;</code> | `choice` | 2 | Нет | Добавить вариант ответа |
+| <code>#</code> | `waitForUser` | 0 | Да | Дождаться ввода |
+| <code>$</code> | `label` | 1 | Нет | Номер метки для перехода |
+| <code>&amp;</code> | [`setCamera`](script%20commands/setCamera.md) | 1 | Нет | Изменить положение камеры |
+| <code>%</code> | `exit` | 0 | Да | Завершить скрипт |
+| <code>&#x27;</code> | [`wizform`](script%20commands/wizform.md) | 3 | Нет | Добавить фею в команду |
+| <code>(</code> | [`spell`](script%20commands/spell.md) | 3 | Нет | Назначить заклинание |
+| <code>8</code> | `else` | 0 | Нет | [Ветвление](#control-flow) |
+| <code>)</code> | `changeWaypoint` | 2 | Да | Сменить путевую точку |
+| <code>*</code> | [`fight`](script%20commands/fight.md) | 2 | Да | Начать дуэль |
+| <code>+</code> | [`lookAtPlayer`](script%20commands/lookAtPlayer.md) | 2 | Да | Повернуться к игроку |
+| <code>,</code> | `changeDatabase` | 1 | Нет | Навсегда заменить запись NPC по UID из fb0x05 |
+| <code>-</code> | [`removeNpc`](script%20commands/removeNpc.md) | 0 | Нет | Удалить текущего NPC |
+| <code>.</code> | `catchWizform` | 0 | Да | Поймать фею |
+| <code>0</code> | `killPlayer` | 0 | Да | Завершить бой поражением игрока |
+| <code>5</code> | `tradingCurrency` | 1 | Нет | Задать валюту по UID из fb0x04 |
+| <code>2</code> | `tradingItem` | 2 | Нет | Цена и UID предмета из fb0x04 |
+| <code>3</code> | `tradingSpell` | 2 | Нет | Цена и UID заклинания из fb0x03 |
+| <code>4</code> | `tradingWizform` | 2 | Нет | Цена и UID феи из fb0x01 |
+| <code>1</code> | [`givePlayerCards`](script%20commands/givePlayerCards.md) | 3 | Нет | Выдать предмет, заклинание или фею |
+| <code>B</code> | [`setupGambling`](script%20commands/setupGambling.md) | 3 | Нет | Добавить варианты выигрыша |
+| <code>6</code> | [`ifPlayerHasCards`](script%20commands/ifPlayerHasCards.md) | 3 | Нет | Проверить инвентарь или команду |
+| <code>@</code> | [`ifPlayerHasSpecials`](script%20commands/ifPlayerHasSpecials.md) | 2 | Нет | Проверить особое условие |
+| <code>=</code> | `ifTriggerIsActive` | 1 | Нет | Проверить активность триггера |
+| <code>9</code> | [`removePlayerCards`](script%20commands/removePlayerCards.md) | 3 | Нет | Удалить из инвентаря |
+| <code>:</code> | `moveSystem` | 2 | Да | Задать режим движения |
+| <code>?</code> | `movementSpeed` | 1 | Нет | Скорость равна аргументу, делённому на 10 |
+| <code>;</code> | [`modifyWizform`](script%20commands/modifyWizform.md) | 2 | Нет | Изменить выбранную фею |
+| <code>&lt;</code> | `lockUserInput` | 1 | Нет | Управлять блокировкой ввода |
+| <code>&gt;</code> | `modifyTrigger` | 3 | Нет | Изменить триггер |
+| <code>A</code> | `playAnimation` | 2 | Да | Проиграть анимацию |
+| <code>D</code> | `ifIsWizform` | 1 | Нет | Проверить вид феи |
+| <code>E</code> | `startPrelude` | 0 | Да | Начать вступление |
+| <code>F</code> | `npcWizFormEscapes` | 0 | Да | Дать фее NPC сбежать |
+| <code>G</code> | `dance` | 1 | Нет | Танец |
+| <code>H</code> | `setGlobal` | 2 | Нет | Задать глобальную переменную |
+| <code>I</code> | `beginIf_global` | 2 | Нет | Проверить глобальную переменную |
+| <code>J</code> | `talk` | 2 | Нет | Начать разговор |
+| <code>K</code> | `goto` | 1 | Нет | Перейти к метке |
+| <code>L</code> | `gotoRandomLabel` | 2 | Нет | Выбрать случайную метку |
+| <code>M</code> | `ask` | 3 | Нет | Задать вопрос |
+| <code>N</code> | `chafferWizForms` | 3 | Нет | Торговаться об обмене фей |
+| <code>O</code> | `setNpcType` | 1 | Нет | Задать тип NPC |
+| <code>P</code> | `deployNpcAtTrigger` | 2 | Нет | Разместить NPC в точке триггера |
+| <code>Q</code> | `delay` | 1 | Да | Выдержать паузу |
+| <code>R</code> | `gotoLabelByRandom` | 2 | Нет | Выбрать ветвь случайно |
+| <code>S</code> | `ifCloseToWaypoint` | 1 | Нет | Проверить близость путевой точки |
+| <code>T</code> | `removeWizForms` | 0 | Нет | Убрать фей |
+| <code>U</code> | `ifNpcModifierHasValue` | 1 | Нет | Проверить модификатор NPC |
+| <code>V</code> | `setNpcModifier` | 3 | Нет | Задать модификатор NPC |
+| <code>W</code> | `defaultWizForm` | 3 | Нет | Выбрать фею из группы |
+| <code>X</code> | `idle` | 0 | Да | Перейти в состояние покоя |
+| <code>Y</code> | `ifPlayerIsClose` | 1 | Нет | Проверить близость игрока |
+| <code>Z</code> | `ifNumberOfNpcsIs` | 2 | Нет | Проверить количество NPC |
+| <code>[</code> | `startEffect` | 2 | Нет | Запустить эффект |
+| <code>&#92;</code> | `setTalkLabels` | 3 | Нет | Задать метки диалога |
+| <code>]</code> | `setCollision` | 1 | Нет | Настроить столкновения |
+| <code>^</code> | `tradeWizform` | 1 | Нет | Обменять фею |
+| <code>_</code> | `createDynamicItems` | 3 | Нет | Создать динамические предметы |
+| <code>&#96;</code> | `playVideo` | 1 | Да | Воспроизвести видео |
+| <code>a</code> | `removeNpcAtTrigger` | 1 | Нет | Удалить NPC в точке триггера |
+| <code>b</code> | `revive` | 0 | Нет | Воскресить |
+| <code>c</code> | `lookAtTrigger` | 2 | Нет | Повернуться к триггеру |
+| <code>d</code> | `ifTriggerIsEnabled` | 1 | Нет | Проверить, включён ли триггер |
+| <code>e</code> | `playSound` | 1 | Нет | Воспроизвести звук |
+| <code>f</code> | `playInArena` | 2 | Да | Перейти к бою на арене |
+| <code>g</code> | `startActorEffect` | 1 | Нет | Запустить эффект персонажа |
+| <code>h</code> | `endActorEffect` | 0 | Нет | Остановить эффект персонажа |
+| <code>i</code> | `createSceneObjects` | 1 | Да | Создать объекты сцены |
+| <code>j</code> | `evolveWizForm` | 1 | Нет | Выполнить эволюцию феи |
+| <code>k</code> | `removeBehavior` | 1 | Нет | Удалить поведение. В Studio используется имя `removeBehaviour` |
+| <code>l</code> | `unlockDoor` | 2 | Нет | Открыть замок двери |
+| <code>m</code> | `endGame` | 0 | Нет | Завершить игру |
+| <code>n</code> | `defaultDeck` | 3 | Нет | Сформировать стандартную команду |
+| <code>o</code> | `subGame` | 3 | Нет | Начать мини-игру |
+| <code>p</code> | `modifyEffect` | 3 | Нет | Изменить эффект |
+| <code>q</code> | `playPlayerAnimation` | 2 | Нет | Проиграть анимацию игрока |
+| <code>s</code> | `playAmyVoice` | 1 | Нет | Воспроизвести голос Эми |
+| <code>r</code> | `createDynamicModel` | 3 | Нет | Создать динамическую модель |
+| <code>t</code> | `deploySound` | 2 | Нет | Разместить источник звука |
+| <code>u</code> | `givePlayerPresent` | 1 | Нет | Вручить игроку подарок |
+| <code>7</code> | `endIf` | 0 | Нет | Завершить условный блок |
+
 ## Порядок выполнения {#control-flow}
 
 Команда может приостановить скрипт до следующего события. По адресу `0x48F211` можно наблюдать уже распознанную команду до её выполнения. Такая запись не гарантирует, что действие завершилось.
@@ -115,92 +204,3 @@ enterSpell.4.3.74
 setNPCType.3
 exit
 ```
-
-## Команды {#commands}
-
-| Код команды | Имя | Аргументы | Остановка | Действие |
-| :---: | --- | :---: | :---: | --- |
-| <code>!</code> | [`say`](script%20commands/say.md) | 2 | Нет | Вывести реплику |
-| <code>C</code> | `setModel` | 1 | Нет | Имя [модели](../resources/AED.md) |
-| <code>&quot;</code> | `choice` | 2 | Нет | Добавить вариант ответа |
-| <code>#</code> | `waitForUser` | 0 | Да | Дождаться ввода |
-| <code>$</code> | `label` | 1 | Нет | Номер метки для перехода |
-| <code>&amp;</code> | [`setCamera`](script%20commands/setCamera.md) | 1 | Нет | Изменить положение камеры |
-| <code>%</code> | `exit` | 0 | Да | Завершить скрипт |
-| <code>&#x27;</code> | [`wizform`](script%20commands/wizform.md) | 3 | Нет | Добавить фею в команду |
-| <code>(</code> | [`spell`](script%20commands/spell.md) | 3 | Нет | Назначить заклинание |
-| <code>8</code> | `else` | 0 | Нет | [Ветвление](#control-flow) |
-| <code>)</code> | `changeWaypoint` | 2 | Да | Сменить путевую точку |
-| <code>*</code> | [`fight`](script%20commands/fight.md) | 2 | Да | Начать дуэль |
-| <code>+</code> | [`lookAtPlayer`](script%20commands/lookAtPlayer.md) | 2 | Да | Повернуться к игроку |
-| <code>,</code> | `changeDatabase` | 1 | Нет | Навсегда заменить запись NPC по UID из fb0x05 |
-| <code>-</code> | [`removeNpc`](script%20commands/removeNpc.md) | 0 | Нет | Удалить текущего NPC |
-| <code>.</code> | `catchWizform` | 0 | Да | Поймать фею |
-| <code>0</code> | `killPlayer` | 0 | Да | Завершить бой поражением игрока |
-| <code>5</code> | `tradingCurrency` | 1 | Нет | Задать валюту по UID из fb0x04 |
-| <code>2</code> | `tradingItem` | 2 | Нет | Цена и UID предмета из fb0x04 |
-| <code>3</code> | `tradingSpell` | 2 | Нет | Цена и UID заклинания из fb0x03 |
-| <code>4</code> | `tradingWizform` | 2 | Нет | Цена и UID феи из fb0x01 |
-| <code>1</code> | [`givePlayerCards`](script%20commands/givePlayerCards.md) | 3 | Нет | Выдать предмет, заклинание или фею |
-| <code>B</code> | [`setupGambling`](script%20commands/setupGambling.md) | 3 | Нет | Добавить варианты выигрыша |
-| <code>6</code> | [`ifPlayerHasCards`](script%20commands/ifPlayerHasCards.md) | 3 | Нет | Проверить инвентарь или команду |
-| <code>@</code> | [`ifPlayerHasSpecials`](script%20commands/ifPlayerHasSpecials.md) | 2 | Нет | Проверить особое условие |
-| <code>=</code> | `ifTriggerIsActive` | 1 | Нет | Проверить активность триггера |
-| <code>9</code> | [`removePlayerCards`](script%20commands/removePlayerCards.md) | 3 | Нет | Удалить из инвентаря |
-| <code>:</code> | `moveSystem` | 2 | Да | Задать режим движения |
-| <code>?</code> | `movementSpeed` | 1 | Нет | Скорость равна аргументу, делённому на 10 |
-| <code>;</code> | [`modifyWizform`](script%20commands/modifyWizform.md) | 2 | Нет | Изменить выбранную фею |
-| <code>&lt;</code> | `lockUserInput` | 1 | Нет | Управлять блокировкой ввода |
-| <code>&gt;</code> | `modifyTrigger` | 3 | Нет | Изменить триггер |
-| <code>A</code> | `playAnimation` | 2 | Да | Проиграть анимацию |
-| <code>D</code> | `ifIsWizform` | 1 | Нет | Проверить вид феи |
-| <code>E</code> | `startPrelude` | 0 | Да | Начать вступление |
-| <code>F</code> | `npcWizFormEscapes` | 0 | Да | Дать фее NPC сбежать |
-| <code>G</code> | `dance` | 1 | Нет | Танец |
-| <code>H</code> | `setGlobal` | 2 | Нет | Задать глобальную переменную |
-| <code>I</code> | `beginIf_global` | 2 | Нет | Проверить глобальную переменную |
-| <code>J</code> | `talk` | 2 | Нет | Начать разговор |
-| <code>K</code> | `goto` | 1 | Нет | Перейти к метке |
-| <code>L</code> | `gotoRandomLabel` | 2 | Нет | Выбрать случайную метку |
-| <code>M</code> | `ask` | 3 | Нет | Задать вопрос |
-| <code>N</code> | `chafferWizForms` | 3 | Нет | Торговаться об обмене фей |
-| <code>O</code> | `setNpcType` | 1 | Нет | Задать тип NPC |
-| <code>P</code> | `deployNpcAtTrigger` | 2 | Нет | Разместить NPC в точке триггера |
-| <code>Q</code> | `delay` | 1 | Да | Выдержать паузу |
-| <code>R</code> | `gotoLabelByRandom` | 2 | Нет | Выбрать ветвь случайно |
-| <code>S</code> | `ifCloseToWaypoint` | 1 | Нет | Проверить близость путевой точки |
-| <code>T</code> | `removeWizForms` | 0 | Нет | Убрать фей |
-| <code>U</code> | `ifNpcModifierHasValue` | 1 | Нет | Проверить модификатор NPC |
-| <code>V</code> | `setNpcModifier` | 3 | Нет | Задать модификатор NPC |
-| <code>W</code> | `defaultWizForm` | 3 | Нет | Выбрать фею из группы |
-| <code>X</code> | `idle` | 0 | Да | Перейти в состояние покоя |
-| <code>Y</code> | `ifPlayerIsClose` | 1 | Нет | Проверить близость игрока |
-| <code>Z</code> | `ifNumberOfNpcsIs` | 2 | Нет | Проверить количество NPC |
-| <code>[</code> | `startEffect` | 2 | Нет | Запустить эффект |
-| <code>&#92;</code> | `setTalkLabels` | 3 | Нет | Задать метки диалога |
-| <code>]</code> | `setCollision` | 1 | Нет | Настроить столкновения |
-| <code>^</code> | `tradeWizform` | 1 | Нет | Обменять фею |
-| <code>_</code> | `createDynamicItems` | 3 | Нет | Создать динамические предметы |
-| <code>&#96;</code> | `playVideo` | 1 | Да | Воспроизвести видео |
-| <code>a</code> | `removeNpcAtTrigger` | 1 | Нет | Удалить NPC в точке триггера |
-| <code>b</code> | `revive` | 0 | Нет | Воскресить |
-| <code>c</code> | `lookAtTrigger` | 2 | Нет | Повернуться к триггеру |
-| <code>d</code> | `ifTriggerIsEnabled` | 1 | Нет | Проверить, включён ли триггер |
-| <code>e</code> | `playSound` | 1 | Нет | Воспроизвести звук |
-| <code>f</code> | `playInArena` | 2 | Да | Перейти к бою на арене |
-| <code>g</code> | `startActorEffect` | 1 | Нет | Запустить эффект персонажа |
-| <code>h</code> | `endActorEffect` | 0 | Нет | Остановить эффект персонажа |
-| <code>i</code> | `createSceneObjects` | 1 | Да | Создать объекты сцены |
-| <code>j</code> | `evolveWizForm` | 1 | Нет | Выполнить эволюцию феи |
-| <code>k</code> | `removeBehavior` | 1 | Нет | Удалить поведение. В Studio используется имя `removeBehaviour` |
-| <code>l</code> | `unlockDoor` | 2 | Нет | Открыть замок двери |
-| <code>m</code> | `endGame` | 0 | Нет | Завершить игру |
-| <code>n</code> | `defaultDeck` | 3 | Нет | Сформировать стандартную команду |
-| <code>o</code> | `subGame` | 3 | Нет | Начать мини-игру |
-| <code>p</code> | `modifyEffect` | 3 | Нет | Изменить эффект |
-| <code>q</code> | `playPlayerAnimation` | 2 | Нет | Проиграть анимацию игрока |
-| <code>s</code> | `playAmyVoice` | 1 | Нет | Воспроизвести голос Эми |
-| <code>r</code> | `createDynamicModel` | 3 | Нет | Создать динамическую модель |
-| <code>t</code> | `deploySound` | 2 | Нет | Разместить источник звука |
-| <code>u</code> | `givePlayerPresent` | 1 | Нет | Вручить игроку подарок |
-| <code>7</code> | `endIf` | 0 | Нет | Завершить условный блок |

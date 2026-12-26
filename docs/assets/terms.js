@@ -11,7 +11,7 @@ if (article) {
   const nodes = []
   while (walker.nextNode()) {
     const node = walker.currentNode
-    if (!node.parentElement.closest("a, pre, button, h1, h2, h3, h4, .zz-topics, .md-clipboard")) nodes.push(node)
+    if (!node.parentElement.closest("a, pre, button, h1, h2, h3, h4, .md-clipboard")) nodes.push(node)
   }
   const seen = new Set()
   const tip = document.createElement("div")

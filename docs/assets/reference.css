@@ -22,23 +22,16 @@ body[data-md-color-scheme="slate"] {
   letter-spacing: -.025em;
   text-wrap: balance;
 }
-.md-typeset h1 { margin-bottom: .6em; line-height: 1.18; }
-.md-typeset h2 { font-size: 1.35em; margin: 1.65em 0 .6em; }
-.md-typeset h3 { font-size: 1.1em; }
-.md-typeset .zz-intro { font-size: 1.08em; color: var(--md-default-fg-color--light); }
-.md-typeset .zz-topics.grid { grid-template-columns: repeat(auto-fit,minmax(min(100%,16rem),1fr)); gap: .6rem; }
-.md-typeset .zz-topics.cards > ul > li {
-  position: relative;
-  padding: .8rem 1rem;
-  border: 1px solid var(--zz-rule);
-  border-radius: .55rem;
-  background: linear-gradient(115deg,var(--zz-tint),transparent);
+.md-main__inner { margin-top: .65rem; }
+.md-typeset { font-size: .78rem; line-height: 1.48; }
+.md-typeset h1 { font-size: 1.55em; margin-bottom: .45em; line-height: 1.18; }
+.md-typeset h2 { font-size: 1.22em; margin: 1em 0 .35em; }
+.md-typeset h3 { font-size: 1.08em; margin: .85em 0 .35em; }
+.md-typeset :is(p,ol,ul,.highlight,.md-typeset__scrollwrap) { margin-block: .5em; }
+.md-typeset :is(ol,ul) li { margin-bottom: .25em; }
+@media (min-width: 76.25em) {
+  .md-sidebar { width: 10.6rem; }
 }
-.zz-topics .twemoji { color: var(--md-typeset-a-color); font-size: 1.32em; margin-right: .25rem; }
-.zz-topics a::after { content: ""; position: absolute; inset: 0; }
-.zz-topics p:first-child { margin-bottom: .3rem; }
-.zz-topics p:last-child { margin-top: 0; font-size: .92em; }
-.md-typeset .zz-topics.cards > ul > li:is(:hover,:focus-within) { border-color: var(--md-typeset-a-color); }
 .md-typeset :not(pre) > code {
   border-radius: .22rem;
   background: var(--zz-tint);
@@ -53,20 +46,20 @@ body[data-md-color-scheme="slate"] {
 .zz-meta code { font-weight: 650; min-width: 1.5em; text-align: center; }
 
 /* Keep numeric identifiers aligned and visible when a table scrolls. */
-.md-typeset .md-typeset__table { display: block; min-width: 100%; width: fit-content; }
+.md-typeset .md-typeset__table { display: block; width: fit-content; padding: 0; }
 .md-typeset table:not([class]) {
   display: table;
-  width: 100%;
+  width: auto;
   margin: 0;
   border-radius: .35rem;
   border-color: var(--zz-rule);
   font-size: .86em;
-  line-height: 1.35;
+  line-height: 1.22;
   font-variant-numeric: tabular-nums;
 }
 .md-typeset table:not([class]) :is(th,td) {
   min-width: 0;
-  padding: .28rem .52rem;
+  padding: .1rem .32rem;
   vertical-align: middle;
   border-color: var(--zz-rule);
 }
@@ -80,7 +73,7 @@ body[data-md-color-scheme="slate"] {
   left: 0;
   z-index: 1;
   max-width: 38vw;
-  overflow-wrap: anywhere;
+  overflow-wrap: break-word;
 }
 .md-typeset table:not([class]) td:first-child code { font-weight: bold; white-space: nowrap; }
 .md-typeset table:not([class]) td code { font-size: .96em; }
@@ -107,11 +100,6 @@ body[data-md-color-scheme="slate"] {
   line-height: 1.45;
   box-shadow: 0 .15rem .65rem #0002;
 }
-@media (max-width: 44.99em) {
-  .md-typeset h1 { font-size: 1.65em; }
-  .md-typeset table:not([class]) :is(th,td) { padding: .24rem .36rem; }
-  .md-typeset .zz-topics.cards > ul > li { padding: .6rem .8rem; }
-}
 
 .md-typeset table:not([class]) td code { white-space: nowrap; }
 .md-typeset #commands + .md-typeset__scrollwrap th { white-space: normal; }
@@ -122,10 +110,10 @@ body[data-md-color-scheme="slate"] {
   font-size: 1.02em;
 }
 .md-typeset #commands + .md-typeset__scrollwrap td:last-child { min-width: 7rem; }
-.md-typeset #commands + .md-typeset__scrollwrap :is(th,td) { padding: .2rem .38rem; }
-.md-typeset #commands + .md-typeset__scrollwrap th:first-child { width: 4.1rem; }
+.md-typeset table:not([class]) :is(td,th) > :is(p,ul,ol) { margin-block: 0; }
+.md-typeset #commands + .md-typeset__scrollwrap th:first-child { min-width: 3.9rem; }
 .zz-term { white-space: normal; }
-.md-typeset .md-typeset__scrollwrap { overscroll-behavior-x: contain; }
+.md-typeset .md-typeset__scrollwrap { margin-inline: 0; overscroll-behavior-x: contain; }
 .md-typeset table:not([class]) { overflow: visible; }
 .md-typeset table:not([class]) th:first-child { z-index: 2; }
 .md-typeset .zz-meta code { display: inline-block; font-size: 1.05em; }

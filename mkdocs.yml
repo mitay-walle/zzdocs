@@ -11,12 +11,10 @@ theme:
     - navigation.sections
     - navigation.indexes
     - navigation.top
-    - navigation.footer
     - navigation.tracking
     - search.suggest
     - search.highlight
     - content.code.copy
-    - content.action.edit
   palette:
     - media: "(prefers-color-scheme)"
       scheme: default
@@ -45,9 +43,6 @@ markdown_extensions:
       end_url: '.md'
   - attr_list
   - md_in_html
-  - pymdownx.emoji:
-      emoji_index: !!python/name:material.extensions.emoji.twemoji
-      emoji_generator: !!python/name:material.extensions.emoji.to_svg
   - pymdownx.highlight
   - pymdownx.superfences
   - toc:
