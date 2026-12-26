@@ -145,6 +145,9 @@ nav:
       - resources/SKA.md
   - History: Status.md
 
+hooks:
+  - navigation.py
+
 extra_css:
   - assets/reference.css
 extra_javascript:

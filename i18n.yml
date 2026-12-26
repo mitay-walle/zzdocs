@@ -47,3 +47,27 @@ plugins:
                 toggle:
                   icon: material/brightness-4
                   name: Использовать системную тему
+
+extra:
+  nav_codes:
+    SCN_2DSample: {code: 2DSamples_v2, en: 2D sounds, ru: Двумерные звуки}
+    SCN_3DSample: {code: 3DSamples_v2, en: 3D sounds, ru: Объёмные звуки}
+    SCN_AmbientSound: {code: AmbientSound, en: Ambient sound, ru: Фоновые звуки}
+    SCN_Backdrop: {code: Backdrop, en: Background, ru: Фон}
+    SCN_Behavior: {code: Behaviors, en: Object behavior, ru: Поведение}
+    SCN_Dataset: {code: Dataset, en: Scene data, ru: Данные сцены}
+    SCN_DynamicModel: {code: DynamicModels, en: Dynamic models, ru: Динамические модели}
+    SCN_Effect: {code: "Effects[_v2]", en: Effects, ru: Эффекты}
+    SCN_FOModel: {code: "FOModels[_v?]", en: Optional models, ru: Доп. модели}
+    SCN_Light: {code: Lights, en: Light sources, ru: Источники света}
+    SCN_Misc: {code: Misc, en: Camera and fog, ru: Камера и туман}
+    SCN_Model: {code: "Models[_v?]", en: Main models, ru: Основные модели}
+    SCN_Music: {code: Music, en: Scene music, ru: Музыка}
+    SCN_Sample: {code: Samples, en: Unused sounds, ru: Старые звуки}
+    SCN_Scene: {code: Scene, en: Scene items, ru: Предметы сцены}
+    SCN_TextureProperty: {code: TextureProperties, en: Footsteps, ru: Звуки шагов}
+    SCN_Trigger: {code: Triggers, en: Scene triggers, ru: Триггеры}
+    SCN_VertexModifier: {code: VertexModifiers, en: Vertex modifiers, ru: Модификаторы вершин}
+    SCN_WaypointSystem: {code: WaypointSystem, en: Waypoints, ru: Путевые точки}
+    CFG_Map: {code: map.cfg, en: Map markers, ru: Метки на карте}
+    CFG_Vars: {code: "ai.cfg / wizform.cfg / net.cfg", en: Game settings, ru: Параметры игры}
