@@ -2,27 +2,21 @@
 
 The small balm heals 20 HP. Two mods add 5 and 10 HP for a total of **35 HP**.
 
-## Subscription {#source}
+## Create the second mod {#source}
 
-Both mods check `expected` against the original [item](../resources/FBS/fb0x04.md) script. Give the second mod a different `modId` and `modifyWizform.0.10`.
+1. Keep the [first mod](index.md) enabled. Copy its JSON to `extra-heal.events.json`.
+2. Change only the two values below. Leave `expected` unchanged because both mods check the original balm.
 
-~~~json title="small-heal.events.json"
-{
-  "version": 1,
-  "modId": "small-heal",
-  "handlers": [{
-    "event": "ItemUsed",
-    "uid": "23173793",
-    "expected": ";.0.20\n",
-    "order": 0,
-    "commands": ["modifyWizform.0.5"]
-  }]
-}
-~~~
+| Field | First mod | Second mod |
+|---|---|---|
+| `modId` | `small-heal` | `extra-heal` |
+| `commands[0]` | `modifyWizform.0.5` | `modifyWizform.0.10` |
+
+Zip the second file separately as `extra-heal.zip`. Install, enable and deploy it in Vortex.
 
 ## Result {#result}
 
-The original [healing command](../internal/script%20commands/modifyWizform.md) runs once after both bonuses.
+With `small-heal` first in Vortex, the [healing script](../internal/script%20commands/modifyWizform.md) looks like this. The original command runs once.
 
 ~~~text
 ;.0.5
@@ -30,4 +24,13 @@ The original [healing command](../internal/script%20commands/modifyWizform.md) r
 ;.0.20
 ~~~
 
-Test on a conscious fairy missing at least 35 HP. Expect 30 HP without the first mod or 25 HP without the second.
+Use the same conscious fairy missing at least 35 HP. After each change, deploy and reload the save from before the heal.
+
+| Enabled mods | Healing |
+|---|---:|
+| Both in either order | 35 HP |
+| Only `extra-heal` | 30 HP |
+| Only `small-heal` | 25 HP |
+| Neither | 20 HP |
+
+If both mods replace the entire item script, the last replacement wins in Vortex. Here both bonuses apply because each mod subscribes to `ItemUsed`.

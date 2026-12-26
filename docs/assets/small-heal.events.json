@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "modId": "small-heal",
+  "handlers": [{
+    "event": "ItemUsed",
+    "uid": "23173793",
+    "expected": ";.0.20\n",
+    "commands": ["modifyWizform.0.5"]
+  }]
+}

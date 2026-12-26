@@ -6,7 +6,7 @@ hide:
 
 # Справочник ZanZarah {#zanzarah-knowledge-base}
 
-**Моддинг** · [Принципы](modding/index.md) · [Пример объединения](modding/balm.md)
+**Моддинг** · [Первый мод](modding/index.md) · [Два мода](modding/balm.md) · [Принципы](modding/principles.md)
 
 **Скрипты** · [Команды](internal/Scripts.md#commands) · [События NPC](resources/FBS/fb0x05.md) · [Диалоги](resources/FBS/fb0x06.md) · [Дуэли](internal/script%20commands/fight.md)
 
