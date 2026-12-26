@@ -146,3 +146,15 @@ body[data-md-color-scheme="slate"] {
 .md-typeset #files + p + .md-typeset__scrollwrap table:not([class]) td:first-child {
   max-width: none;
 }
+
+.zz-gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(min(100%,14rem),1fr));
+  gap: .8rem;
+  margin-block: .75rem;
+}
+.md-typeset .zz-gallery p { margin: 0; font-size: .92em; }
+.zz-gallery img { display: block; width: 100%; margin-bottom: .3rem; border-radius: .2rem; }
+.zz-sheets img { background: #141923; object-fit: contain; height: 4.5rem; margin-top: .25rem; image-rendering: pixelated; }
+.zz-sheets p:nth-child(-n+3) img { image-rendering: auto; }
+.zz-sheets code { font-size: .8em; }

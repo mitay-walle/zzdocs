@@ -3,13 +3,13 @@
 
 ## Формат данных {#data-format}
 
-| Размер | Тип |  Section  | Описание |
+| Размер | Тип | Раздел | Описание |
 |------|------|-----------|-------------|
-|      |[ZZVersion](../internal/ZZVersion.md)| Заголовок | Эта версия должна быть совместима с внутренней структурой игры ZZVersion. |
+|      |[ZZVersion](../internal/ZZVersion.md)| Заголовок | Версия сохранения, совместимая с версией игры. |
 |      |zstring| Заголовок   | Имя игрока |
-|  4B  | uint | Location  | Размер структуры блока расположения (всегда 8) |
-|  4B  | uint | Location  | Scene ID    |
-|  4B  | uint | Location  | Входной триггер ID |
+|  4B  | uint | Location  | Размер блока положения, 8 байт |
+|  4B  | uint | Location  | ID сцены    |
+|  4B  | uint | Location  | ID входного триггера |
 |  4B  | uint | GameState | Количество сцен с сохранёнными изменениями |
 |      |[GameStateScene[]](#gamestatescene)| GameState | Данные сцены |
 |  4B  | uint | Inventory | Число записей инвентаря |
@@ -32,8 +32,8 @@
 
 | Размер | Тип | Описание |
 |------|------|-------------|
-|  4B  | enum | Тип GameStateMod (см.) [GameStateModType](#gamestatemodtype)) |
-|      |      | [GameStateModType](#gamestatemodtype) Конкретные данные |
+|  4B  | enum | [Тип изменения](#gamestatemodtype) |
+|      |      | Данные [выбранного типа](#gamestatemodtype) |
 
 ## GameStateModType {#gamestatemodtype}
 
@@ -122,15 +122,15 @@
 |------|------|-------------|
 |  4B  | uint | *changeCountLevel* - Число повышений уровня феи |
 |  4B  | uint | *level*     |
-|  4B  | uint | **unknown** |
-|  4B  | uint | **unknown** |
+|  4B  | uint | Назначение неизвестно |
+|  4B  | uint | Назначение неизвестно |
 |  4B  | uint | *changeCountXP* - Сколько раз эта фея получала XP |
 |  4B  | uint | *curXP*     |
 | 12B  |[SpellReq](#spellreq)[4]| Текущие требования к заклинанию |
 | 16B  |uint[4]| Индексы заклинаний (в инвентаре игрока) |
 |  4B  | uint | Место феи в команде игрока |
 |  4B  | uint | *statusEffect* |
-| 20B  |uint[5]| **unknown** |
+| 20B  |uint[5]| Назначение неизвестно |
 |  4B  | uint | Текущее здоровье |
 |      |zstring| *name*     |
 

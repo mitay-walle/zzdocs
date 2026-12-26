@@ -1,6 +1,6 @@
-# Basic information
+# RenderWare streams {#basic-information}
 
-RWBS stands for RenderWare Binary Stream, this format is used for saving models (.dff) and worlds (.bsp) in ZanZarah. It is comprised by a hierachical structure of sections which either store binary data or other sections, so a common structure is:
+RenderWare Binary Stream (RWBS) stores [DFF models](../DFF.md) and [BSP worlds](../BSP.md) as a tree of sections. Each section holds binary data or child sections.
 
 * [Header](#header-format)
      * [[RWStruct]]

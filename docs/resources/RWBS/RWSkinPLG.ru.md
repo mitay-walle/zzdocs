@@ -21,13 +21,13 @@
 |  4b  | uint | _idx_
 |  4b  | BoneFlags | костяные флаги |
 | 12b  |Vector| _right_
-|  4b  | uint | ___unused___
+|  4b  | uint | Не используется
 | 12b  |Vector| _up_
-|  4b  | uint | ___unused___
+|  4b  | uint | Не используется
 | 12b  |Vector| _at_
-|  4b  | uint | ___unused___
+|  4b  | uint | Не используется
 | 12b  |Vector| _pos_
-|  4b  | uint | ___unused___
+|  4b  | uint | Не используется
 
 ### Кости флаги {#bone-flags}
 
@@ -35,4 +35,4 @@
 |:--------:|:-------------|
 |     0    | Бездетный |
 |     1    | У него есть еще один брат |
-|     3    | __unknown__  |
+|     3    | Назначение неизвестно  |

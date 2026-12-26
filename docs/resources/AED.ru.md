@@ -1,27 +1,24 @@
-#  AED {#aed}
+# AED {#aed}
 
-Описание ActorExAED) файлы в занзарах отображаются между моделью тела, дополнительной моделью крыльев и набором анимаций на часть. [Файлы сцен](./SCN/index.md).
+Файл ActorEx Description связывает модели тела и крыльев с их анимациями.
 
 ## Формат данных {#data-format}
 
-- Первая струна в одной AED Файл является ```[ActorExDescriptionFile]```
-- После этого существует последовательность секций, все из которых начинаются с zstring, содержащей имя в квадратных скобках.
-- Каждый раздел имеет свой формат данных.
-- Конец файла сигнализируется заголовком раздела ```[EOS]``` которые не имеют другой информации.
+Первая строка `zstring` содержит `[ActorExDescriptionFile]`. Как и в [SCN](./SCN/index.md), имя каждой секции записано в квадратных скобках. Файл заканчивается пустой секцией `[EOS]`.
 
 ## Секции {#sections}
 
-|       SectionName       |    Dataformat    |                                      Описание                                      |
-|:-----------------------:|------------------|---------------------------------------------------------------------------------------|
-| ModelFilename_Body      | zstring          | The [[DFF]] Файл для тела                                                         |
-| AnimationPoolID_Body    | int32            | неиспользованный ID Для анимационного бассейна                                                   |
-| AnimationFilename_Body  | zstring + enum   | A [[SKA]] в бассейне анимации тела и его [AnimationType](#animationtype)          |
-| ModelFilename_Wings     | zstring          | The [[DFF]] Файл для (необязательно) крыльев                                             |
-| AnimationPoolID_Wings   | int32            | неиспользованный ID Для анимационного бассейна                                                   |
-| AnimationFilename_Wings | zstring + enum   | A [[SKA]] в бассейне анимации крыльев и его [AnimationType](#animationtype)         |
-| AttachWingsToBone       | int32            | Кость ID для крепления корневой кости крыльев к                              |
-| HeadBoneID              | int32            | Корневая головная кость IDПользование еще не известно                                          |
-| EffectBoneID            | int32            | Кость ID Приложить возможный эффект актера к                                      |
+| Секция | Тип | Назначение |
+|---|---|---|
+| ModelFilename_Body | zstring | Модель тела [[DFF]] |
+| AnimationPoolID_Body | int32 | Неиспользуемый ID набора анимаций тела |
+| AnimationFilename_Body | zstring + enum | Анимация тела [[SKA]] и её [тип](#animationtype) |
+| ModelFilename_Wings | zstring | Модель крыльев [[DFF]], если они есть |
+| AnimationPoolID_Wings | int32 | Неиспользуемый ID набора анимаций крыльев |
+| AnimationFilename_Wings | zstring + enum | Анимация крыльев [[SKA]] и её [тип](#animationtype) |
+| AttachWingsToBone | int32 | ID кости тела, к которой крепятся крылья |
+| HeadBoneID | int32 | ID корневой кости головы. Назначение поля неизвестно |
+| EffectBoneID | int32 | ID кости для привязки эффекта |
 
 ## AnimationType {#animationtype}
 

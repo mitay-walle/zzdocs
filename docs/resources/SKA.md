@@ -1,5 +1,6 @@
 # SKA
-SKA files are used to describe animations of actors. Despite the data format being developed by Criterion Software for Renderware, the file does not inherit the [RWBS](./RWBS/index.md) format.
+
+SKA stores actor animations as keyframes. This RenderWare format has no [RWBS](./RWBS/index.md) sections.
 
 ## Data format
 

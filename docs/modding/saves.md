@@ -1,12 +1,14 @@
 # Mod with save data {#save-data}
 
-`journey` counts loads and saves per character, including existing characters. The counters have no in-game display.
+This mod counts loads and saves for each character.
 
 [Download journey.zan.json](../assets/journey.zan.json){ download }
 
 ~~~json title="journey.zan.json"
 --8<-- "docs/assets/journey.zan.json"
 ~~~
+
+The `modId` value `journey` identifies this mod. Foundation stores `loads` and `saves` under `script.journey` in the `.zmod` file. Keep this ID across updates to continue counting.
 
 Install a ZIP containing only `journey.zan.json` at its root in Vortex. Enable the mod and [Modding Foundation](foundation.md), then click **Deploy Mods**. The ZanZarah extension compiles the rules into `Configs/ZanState.rules`.
 
@@ -31,4 +33,4 @@ Start with a save that has never used `journey`. This example assumes no autosav
 
 [![Slot 0000 and two journey keys](../assets/state-en.png)](../assets/state-en.png)
 
-`×2` counts keys. Studio hides the counter values. Keep `modId` stable across releases so the mod can read its data again after being disabled and re-enabled.
+`×2` means two keys. Studio displays their names.

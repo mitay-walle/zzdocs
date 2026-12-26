@@ -1,6 +1,6 @@
 # Dataset
 
-This section stores various gameplay information about the current scene. Unfortunately the functionality of many flags are not known to this date.
+Scene ID, type, name and gameplay flags.
 
 ## Format
 

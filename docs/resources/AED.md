@@ -1,13 +1,10 @@
-#  AED
+# AED
 
-ActorEx Description (AED) files are in Zanzarah mappings between body model, optional wings model and a set of animations per part. It is developed by Funatics, seen by the similar format for [scene files](./SCN/index.md).
+ActorEx Description files associate the body and optional wing models with their animations.
 
 ## Data Format
 
-- The first zstring in an AED file is ```[ActorExDescriptionFile]```
-- After this there is a sequence of sections all started by a zstring containing the name in square brackets.
-- Each section has his own data format.
-- The end of the file is signaled by the section header ```[EOS]``` which does not have any other information.
+The first `zstring` contains `[ActorExDescriptionFile]`. As in [SCN](./SCN/index.md), each section starts with a bracketed name. An empty `[EOS]` section ends the file.
 
 ## Sections
 

@@ -1,8 +1,10 @@
 # BSP
-Binary Space Partition files are used to store information about scene geometry, their materials and the respective collision data. Therefore the file inherits a recursive structure which is encoded using the [RWBS](./RWBS/index.md) format.
+
+BSP stores scene geometry, materials and collision data.
 
 ## Data format
-Please see the [RWBS](./RWBS/index.md) articles.
+
+[RWBS](./RWBS/index.md) sections form a tree.
 
 ## Common RWBS structure
 

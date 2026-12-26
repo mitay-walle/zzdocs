@@ -8,9 +8,9 @@
 
 | Размер | Тип | Описание |
 |------|------|-------------|
-|  4b  | uint | _flags_ ___unused___
+|  4b  | uint | _flags_ Не используется
 |  4b  | uint | color
-|  4b  | uint | ___unused___
+|  4b  | uint | Не используется
 |  4b  | bool | _isTextured_
 |  4b  |float | _ambient_ <br>__optional__ только после 0x30300
 |  4b  |float | _specular_ <br>__optional__ только после 0x30300

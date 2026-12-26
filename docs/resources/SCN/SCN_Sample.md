@@ -1,3 +1,3 @@
 # Samples [unused]
 
-The documentation of this section is delayed as it isn't used anymore in the game files.
+The game files use [2D samples](SCN_2DSample.md) in place of this legacy section.

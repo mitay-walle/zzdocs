@@ -13,8 +13,8 @@
 |  4b  | uint | _vertexCount_
 | 12b  | Vector | _bbox1_
 | 12b  | Vector | _bbox1_
-|  4b  | uint | ___unused1___
-|  4b  | uint | ___unused2___
+|  4b  | uint | Неиспользуемое поле 1
+|  4b  | uint | Неиспользуемое поле 2
 |      | Вектор[ ] | _vertices_
 |      | Нормальный[ ] | _normals_ (1 на вектор)<br>__optional__ Только если флаги мира содержат норму.
 |  4b  |  uint[]  | _colors_ (1 на вектор)<br>__optional__ Только если флаги мира содержат прелит

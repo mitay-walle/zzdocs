@@ -11,7 +11,7 @@
 |  1b  | enum | _filterMode_ (см. ниже)
 | 4bit | enum | Режим адресации U (см. ниже)
 | 4bit | enum | V режим адресации (см. ниже)
-|15bit | uint | ___unused___
+|15bit | uint | Не используется
 
 ### _filterMode_enum {#filtermode-enum}
 | Имя             | ценность    |

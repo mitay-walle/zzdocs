@@ -1,12 +1,11 @@
 # CardId
 
-The CardId is used by ZanZarah to have a (or another) unique identifier to address items, fairies and spells.
+`CardId` packs the type and number of an item, spell or fairy into one value. The database row UID and the inventory instance index identify different things.
 
 ## Format
-The CardId can be split up in three distinct numbers which hold information:
 
-| Bits  |                     Description                     |
-|-------|-----------------------------------------------------|
-|  0-7  | Unknown field, propably a validation (set to 0xff)  |
-|  8-15 | Type of the CardID (0 = Item, 1 = Spell, 2 = Fairy) |
-| 16-31 | ID of entity                                        |
+| Bits | Meaning |
+|---|---|
+| 0–7 | Unknown purpose. Usually `0xFF` |
+| 8–15 | Type. 0 = item, 1 = spell, 2 = fairy |
+| 16–31 | Number within that type |

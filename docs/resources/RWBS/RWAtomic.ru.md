@@ -11,7 +11,7 @@
 | 4b   | uint | _frameIndex_
 | 4b   | uint | _geometryIndex_
 | 4b   |flags | Возможны флаги __CollisionTest__(0x01) и __Render__(0x04)
-| 4b   | uint | ___unused___
+| 4b   | uint | Не используется
 
 ## Возможные вложенные секции {#possible-child-sections}
 

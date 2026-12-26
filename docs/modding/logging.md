@@ -1,6 +1,6 @@
 # Logging {#logging}
 
-The ZanZarah extension records sessions automatically when you launch through Vortex. Session logging works without Studio or Modding Foundation.
+The ZanZarah extension records sessions automatically when you launch through Vortex.
 
 ## After a crash {#reports}
 
@@ -10,7 +10,7 @@ The ZanZarah extension records sessions automatically when you launch through Vo
 
 ## Log files {#files}
 
-Paths starting with `System` are relative to the game folder. Available logs depend on installed components.
+Paths starting with `System` are relative to the game folder.
 
 | File | Contents |
 |---|---|

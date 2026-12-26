@@ -1,6 +1,6 @@
 # Tweak variables (ai.cfg / wizform.cfg / net.cfg)
 
-These config files store variables which are either a floating point number or a string. The binary format is a bit unnecessary complicated and the actual use of the variables is yet to be known.
+Each file stores named variables with floating-point or string values.
 
 ## Format
 

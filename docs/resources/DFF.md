@@ -1,8 +1,10 @@
 # DFF
-DFF files are used to store information about models, static or actors. Therefore they not only contain geometry and material information but also information about animations, bones and skinning. They are structured in the [RWBS](./RWBS/index.md) format.
+
+DFF stores model geometry and materials. Actor models also include bones and skinning data.
 
 ## Data format
-Please see the [RWBS](./RWBS/index.md) articles.
+
+[RWBS](./RWBS/index.md) sections form a tree.
 
 ## Common structure
 

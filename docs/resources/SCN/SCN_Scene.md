@@ -1,7 +1,6 @@
 # SceneItems (Scene)
 
-This section describes some mapping between items from this scene to names, but most names are empty. How this mapping works is unclear.<br/>
-This most likely is just debug information.
+Maps scene objects to names. Most names are empty. The list may have been used for debugging.
 
 ### Format
 | Size | Type  | Description |

@@ -1,12 +1,14 @@
 # Мод с сохранениями {#save-data}
 
-`journey` считает загрузки и сохранения для каждого персонажа. Счётчики работают и на старом сохранении. Мод не добавляет интерфейс в игру.
+Мод считает загрузки и сохранения каждого персонажа.
 
 [Скачать journey.zan.json](../assets/journey.zan.json){ download }
 
 ~~~json title="journey.zan.json"
 --8<-- "docs/assets/journey.zan.json"
 ~~~
+
+`journey` в поле `modId` задаёт имя мода. Foundation хранит счётчики `loads` и `saves` в разделе `script.journey` файла `.zmod`. При обновлении сохраните этот ID, чтобы продолжить счёт.
 
 Установите ZIP с одним `journey.zan.json` в корне через Vortex. Включите мод и [Modding Foundation](foundation.md), затем нажмите **Deploy Mods**. Расширение ZanZarah соберёт правила в `Configs/ZanState.rules`.
 
@@ -31,4 +33,4 @@
 
 [![Слот 0000 и два ключа мода journey](../assets/state-ru.png)](../assets/state-ru.png)
 
-`×2` означает два ключа. Значения счётчиков Studio не показывает. Сохраните `modId` при обновлении, чтобы мод продолжил читать свои данные после отключения и повторного включения.
+`×2` означает два ключа. Studio показывает их имена.

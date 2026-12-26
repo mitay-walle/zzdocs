@@ -1,17 +1,10 @@
-# Basic information
+# Scenes (SCN) {#basic-information}
 
-The scene format contains all gameplay-specific informations about a world the player might travel. This also includes all duel arenas where the player is controlling a fairy instead of Amy. <br/>
-This does not include any form of geometry, which would be stored in [BSP](../BSP.md) and [DFF](../DFF.md) files.
+SCN files describe objects and gameplay rules in exploration areas and duel arenas. [BSP](../BSP.md) and [DFF](../DFF.md) files supply geometry.
 
 ## General format
 
-* The scene format consists of several sections each of which may only occur once in the file and each of which has its own binary format.
-* Each sections starts with a section name as a *zstring* and its size is determined by its content.
-* A section name is always contained in brackets ```[...]```
-* The first section name to occur is ```Scenefile``` which does not have any further content.
-* The last section name is ```EOS``` which also does not have any further content.
-* Many sections contain an structure array whose count is the first unsigned 32bit integer in the section content.
-* The following sections may occur:
+Each section occurs at most once. A `zstring` holds its name in brackets. The contents determine the section size. Empty `Scenefile` and `EOS` sections mark the beginning and end. Arrays usually start with an unsigned 32-bit count.
 
 ## Sections
 

@@ -1,13 +1,10 @@
 # Models (Models[_v?])
 
-These sections describe models which are essential to the gameplay or the design of the scene. <br/>
-There are different version of the section, but for now only Models_v3 is described, as the other versions are not used in the game files.
+Core models used in gameplay and scenery. The layout below covers `Models_v3`.
 
-### Format
+## Format
 
-Each section is an array of their respective structure.
-
-#### Model_v3
+Array of `Model_v3`{#model_v3} records.
 
 | Size | Type  | Description |
 |------|-------|-------------|

@@ -1,6 +1,6 @@
 # Map markers (map.cfg)
 
-map.cfg stores various map markers, unfortunately there exists another internal but similar map marker list. The relationship between those two has yet to be analysed.
+`map.cfg` stores marker positions and scene IDs. Its relationship to the internal marker list remains unknown.
 
 ## Format
 
@@ -32,7 +32,6 @@ map.cfg stores various map markers, unfortunately there exists another internal 
 
 ## Ingame display
 
-The color bitmap of the map displayed in the game is stored in *BITMAPS/MAP001T.BMP*, but the game shows sections only if the player has the respective item.
-The information what pixels to draw is stored in *BITMAPS/MAP001M.RAW* which is an array of bytes with size 640*480, where each byte is a [section](#section) number.
+`BITMAPS/MAP001T.BMP` holds the map image. Each byte of `BITMAPS/MAP001M.RAW` identifies the [region](#section) for one pixel of the 640 × 480 map. A region appears when the player owns its map.
 
-The map markers stored in map.cfg are not always shown but the scene name is shown upon hovering the mouse near a marker (in a circle with radius 50px).
+Hover within 50 pixels of a marker to see the scene name, even when the marker is hidden.

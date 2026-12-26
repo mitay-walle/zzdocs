@@ -1,13 +1,10 @@
 # FOModels (FOModels[_v?])
 
-These sections describe optional models, which are not essential to the gameplay. <br/>
-There are different version of the section, but for now only FOModels_v4 is described, as the older versions are not used in the game files.
+Optional scenery models. The layout below covers `FOModels_v4`.
 
 ## Format
 
-Each section is a array of their respective structure.
-
-### FOModel_v4
+Array of `FOModel_v4`{#fomodel_v4} records.
 
 | Size | Type  | Description |
 |------|-------|-------------|

@@ -1,6 +1,6 @@
 # Global variables
 
-There are two script commands referring global variables (`setGlobal` and `beginIf_global`), but these commands don't occur in any scripts in the database. It seems like this system was once used but later deprecated and remained unused until release.
+The engine supports `setGlobal` and `beginIf_global`. Neither command appears in the original database scripts.
 
 ## Internal workings
 
