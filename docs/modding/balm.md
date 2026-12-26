@@ -12,7 +12,7 @@ The small balm heals 20 HP. Two mods add 5 and 10 HP for a total of **35 HP**.
 | `modId` | `small-heal` | `extra-heal` |
 | `commands[0]` | `modifyWizform.0.5` | `modifyWizform.0.10` |
 
-Zip the second file separately as `extra-heal.zip`. Install, enable and deploy it in Vortex.
+Zip the second file separately as `extra-heal.zip`. Install and enable it in Vortex.
 
 ## Result {#result}
 
@@ -24,7 +24,7 @@ With `small-heal` first in Vortex, the [healing script](../internal/script%20com
 ;.0.20
 ~~~
 
-Use the same conscious fairy missing at least 35 HP. After each change, deploy and reload the save from before the heal.
+Use the same conscious fairy missing at least 35 HP. After each change, reload the save from before the heal.
 
 | Enabled mods | Healing |
 |---|---:|

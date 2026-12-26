@@ -8,11 +8,12 @@ Modding Foundation exposes game data and rules through external files. Authors d
 
 | Task | How it works |
 |---|---|
-| Edit game data | A mod targets a [table](../resources/FBS/index.md), row UID and field. The compiler combines edits to different fields. |
-| Subscribe to an event | `ItemUsed` fires on item use, `NpcInteraction` on interaction and `NpcDefeated` when the player defeats an NPC. |
-| Add artwork | The compiler [packs PNGs into an atlas](atlases.md) alongside artwork from other mods. |
-| Persist progress | [Save rules](saves.md) write character data to `.zmod`. Shared settings live in `ZanGlobals.zmod`. |
-| Add settings | Mods define menu entries, windows and tooltips in JSON. Foundation displays them in game using localized strings. |
+| [Add a record](records.md) | Vortex maps a string ID to an in-game UID and merges changes to different fields. |
+| [Subscribe to an event](events.md) | Run commands on item use, NPC interaction, model setup or victory. |
+| [Edit a scene](scenes.md) | Add a location, move an object or link an NPC to a trigger. |
+| [Replace a sprite](atlases.md) | The compiler fits the PNG into its atlas frame. |
+| [Save progress](saves.md) | `state` rules write values to the character’s `.zmod` file. |
+| [Add a setting](localization.md#settings) | Define a toggle and translate its label. |
 
 ## Event example {#events}
 

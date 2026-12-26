@@ -26,30 +26,40 @@ Place `balm-icon.zan.json` and the `icons` folder containing `balm.png` at the r
 
 ## Portraits in the fairy table {#fairies}
 
-The compiler matches each [fairy record](../resources/FBS/fb0x01.md) to its PNG by UID. The number in `CardId` selects the frame in `WIZ000T.BMP`.
+| Fairy | [`uid` format](records.md#identity) | Example |
+|---|---|---|
+| Base game | UID, 8 hexadecimal digits | `57A6D0A0` |
+| Added by a mod | String `modId:fairy:localId` | `forest:fairy:fern` |
 
-[![Fairy table in Studio](../assets/studio-database-en.jpg){ width="430" }](../assets/studio-database-en.jpg)
+For a new fairy, use the same `uid` in `database.add` and `icons`. Vortex assigns the in-game UID at deployment. The fairy number in `CardId` selects the frame in `WIZ000T.BMP`.
 
-| Task | Mod input |
-|---|---|
-| Replace a portrait | Existing fairy UID and PNG path in `icons` |
-| Add a fairy | A new `db: 1` row in `database.add` and a PNG with the same UID in `icons`. The compiler assigns `cardId` |
-| Change health | The row’s `hp` field. The portrait stays the same |
+In `forest.zan.json` the new fairy inherits its name and model from template `846D6720`. The mod supplies 251 HP and a portrait. The compiler assigns `cardId`.
 
-Portrait binding in `fairy-test-a.zan.json`
-
-~~~json
-{"icons": [{"db": 1, "uid": "FEA000A0", "file": "icons/a.png"}]}
+~~~json title="forest.zan.json"
+{
+  "version": 1,
+  "modId": "forest",
+  "identityVersion": 1,
+  "database": {
+    "lang": "en",
+    "add": [{
+      "db": 1, "uid": "forest:fairy:fern",
+      "template": "846D6720",
+      "values": {"hp": 251}
+    }]
+  },
+  "icons": [{"db": 1, "uid": "forest:fairy:fern", "file": "icons/a.png"}]
+}
 ~~~
 
-Two mods add a fairy each. This build assigned numbers 77 and 78.
+Two mods can both name a fairy `fern`. The `forest` and `meadow` prefixes keep their portraits distinct.
 
-| UID | HP | Mod sprite | Game frame |
+| String ID | HP | Mod sprite | Game frame |
 |---|---:|---|---:|
-| `FEA000A0` | 251 | `icons/a.png` | 77 |
-| `FEA000B0` | 252 | `icons/b.png` | 78 |
+| `forest:fairy:fern` | 251 | `icons/a.png` | 78 |
+| `meadow:fairy:fern` | 252 | `icons/b.png` | 77 |
 
-Disable the first mod and the second fairy keeps frame 78. Restore the first mod and reverse their order. Both fairies keep their portraits.
+Disable the first mod and the second fairy keeps frame 77. Restore the first mod and reverse their order. Both fairies keep their portraits.
 
 ## Elemental effectiveness chart {#balance}
 

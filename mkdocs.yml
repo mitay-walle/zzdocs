@@ -58,6 +58,10 @@ nav:
       - modding/index.md
       - modding/studio.md
       - modding/foundation.md
+      - modding/records.md
+      - modding/events.md
+      - modding/scenes.md
+      - modding/localization.md
       - modding/atlases.md
       - modding/saves.md
       - modding/balm.md

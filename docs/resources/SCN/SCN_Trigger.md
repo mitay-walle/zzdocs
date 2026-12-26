@@ -1,6 +1,7 @@
 # Triggers
 
 This section describes areas in the scene and how the game shall use them.
+[Trigger references when merging mods](../../modding/scenes.md#links).
 
 ## Format
 

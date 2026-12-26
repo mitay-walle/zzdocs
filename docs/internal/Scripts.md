@@ -66,7 +66,7 @@ On Steam build 743506 the parser at `0x48EE7B` reads the first byte of the token
 | <code>M</code> | `ask` | 3 | No | Ask a question |
 | <code>N</code> | `chafferWizForms` | 3 | No | Negotiate a fairy trade |
 | <code>O</code> | `setNpcType` | 1 | No | Set NPC type |
-| <code>P</code> | `deployNpcAtTrigger` | 2 | No | Place an NPC at a trigger |
+| <code>P</code> | `deployNpcAtTrigger` | 2 | No | Move an actor to a trigger |
 | <code>Q</code> | `delay` | 1 | Yes | Wait |
 | <code>R</code> | `gotoLabelByRandom` | 2 | No | Branch at random |
 | <code>S</code> | `ifCloseToWaypoint` | 1 | No | Check distance to a waypoint |
@@ -105,6 +105,20 @@ On Steam build 743506 the parser at `0x48EE7B` reads the first byte of the token
 | <code>t</code> | `deploySound` | 2 | No | Place a sound source |
 | <code>u</code> | `givePlayerPresent` | 1 | No | Give the player a present |
 | <code>7</code> | `endIf` | 0 | No | End a conditional block |
+
+## NPCs and triggers in Steam 743506 {#placement}
+
+| Command | Target |
+|---|---|
+| `deployNpcAtTrigger.slot.actor` | Moves an existing actor. Use `0` for the speaker, `1` for Amy or a UID for another NPC. The destination lookup skips trigger types 3 and 8. |
+| `removeNpcAtTrigger.slot` | NPC spawn slot. Removing an absent actor again can crash the game. |
+| `changeWaypoint` | Use the first parameter of a type 5 trigger for a waypoint. Destination `-1` approaches Amy. |
+| `ifNumberOfNpcsIs.count.uid` | Counts enabled type 3 and 8 triggers with the specified NPC UID in the current scene. Use `0` to check absence. |
+| `modifyTrigger.mode.scene.slot` | Mode `0` records the change for the specified scene. Mode `1` uses the current scene and ignores `scene`. |
+| `createDynamicItems.item.quantity.slot` | Item number, quantity and trigger slot. A final `-1` uses the NPC position. |
+| `startEffect.kind.slot` | Types `0–3` select `e4015`, `e4017`, `e4006` and `e3002` respectively. A second argument of `-1` selects the current NPC. |
+
+`slot` is the assigned scene trigger number. For new placements see [mod trigger references](../modding/scenes.md#links).
 
 ## Control flow
 

@@ -1,4 +1,5 @@
 # FBS database {#basic-information}
+[IDs for new records and edits to other mods](../../modding/records.md#identity).
 
 ## Contents {#the-content}
 

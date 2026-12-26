@@ -1,4 +1,5 @@
 # База данных FBS {#basic-information}
+[Идентификаторы новых записей и правки других модов](../../modding/records.md#identity).
 
 ## Содержание {#the-content}
 

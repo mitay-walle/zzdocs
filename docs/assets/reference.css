@@ -147,6 +147,27 @@ body[data-md-color-scheme="slate"] {
   max-width: none;
 }
 
+/* Studio launch button, centered at (960, 391) in the 1010 × 433 capture. */
+.md-typeset a[href$="/vortex-studio.png"] {
+  display: block;
+  position: relative;
+  max-width: 1010px;
+}
+.md-typeset a[href$="/vortex-studio.png"] img { display: block; width: 100%; }
+.md-typeset a[href$="/vortex-studio.png"]::after {
+  content: "";
+  position: absolute;
+  left: 95.05%;
+  top: 90.3%;
+  transform: translate(-50%, -50%);
+  width: 3.8%;
+  aspect-ratio: 1;
+  box-sizing: content-box;
+  border: clamp(2px, .24vw, 3px) solid #ffbd3e;
+  border-radius: 18%;
+  pointer-events: none;
+}
+
 .zz-gallery {
   display: grid;
   grid-template-columns: repeat(auto-fit,minmax(min(100%,14rem),1fr));

@@ -6,7 +6,7 @@
 
 === "В Studio"
 
-    1. При [первом запуске Studio](studio.md#setup) укажите папку игры с `Data` и `System`.
+    1. В Vortex откройте **Tools** и [запустите ZanZarah Studio Portable](studio.md#setup).
     2. В пустом проекте откройте **Script IDE**. В поиске введите UID `23173793` и выберите «Малый бальзам».
     3. Замените `modifyWizform.0.20` на `modifyWizform.0.25`. Сохраните скрипт клавишами Ctrl+S.
 
@@ -30,10 +30,7 @@
 
 ## Установка {#install}
 
-1. Закройте игру.
-2. Установите в Vortex один из двух архивов.
-3. Включите `small-heal`.
-4. Нажмите **Deploy Mods**.
+Установите собранный ZIP-архив в Vortex и включите `small-heal`.
 
 ## Проверка {#verification}
 

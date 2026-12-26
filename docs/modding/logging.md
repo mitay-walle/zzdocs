@@ -34,3 +34,12 @@ Open **Script IDE** in [ZanZarah Studio](studio.md).
 | `Ctrl+Alt+←` / `Ctrl+Alt+→` | Step backward or forward through the commands |
 
 Commands from different NPCs can interleave. Match the script and line to [known crash cases](crashes.md). Remove personal paths and usernames before sharing an excerpt.
+
+## Debug a script in Studio {#debug}
+
+1. In **Script IDE**, open the installed script and press **F9** on the target line.
+2. Launch the game. In Studio, click the bug icon to open the debug toolbar and press **F5**.
+3. Trigger the event in game. **F10** follows execution to the next command in the same VM, including jumps. **F5** resumes execution.
+4. Press **Shift+F5** to detach and resume the game.
+
+A hollow circle marks a breakpoint in a draft. Install the build containing that script and reopen Studio. Identical scripts share breakpoints.

@@ -23,4 +23,4 @@ Match the player’s action to the [command log](logging.md#commands) and crash 
 
 For a fault at `0x5869D7`, inspect [triggers in the loaded scene](../resources/SCN/SCN_Trigger.md). The original range is `0–99`. Builds with the extended table support `0–511`. Check script references after merging mods.
 
-Correct the data and deploy again before testing the fix on a copy of the save.
+Test the fix on a copy of the save.

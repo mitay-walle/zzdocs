@@ -1,5 +1,6 @@
 # DAT
-Savegames stored in DAT files consist of various sections. The main parts of it are the GameState and the Inventory. Also the [GlobalVars](../internal/GlobalVars.md) are saved here.
+A DAT save stores scene state, inventory and [global variables](../internal/GlobalVars.md).
+See [slot files and mod data recovery](../modding/saves.md#recovery).
 
 ## Data format
 

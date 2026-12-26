@@ -20,6 +20,8 @@ Run `python -m mkdocs build --strict` and `python check_site.py` before publishi
 
 ## Writing reference pages
 
+- Check the relevant ZanZarah guides before editing. Use `Merge.md` for record ownership and deployment, `Events.md` and `Scripts.md` for handlers, `ModState.md` for saves, and `Portable.md`, `Designer.md` and `Localization.md` for Studio workflows. Verify differences against the matching extension and Foundation compiler.
+- Test examples with the IDs shown on the page. Distinguish a mod's string ID, the game's row UID, the packed `CardId` and the inventory instance index. Link to the owning reference for details.
 - Give each page one job. Match the page heading to its navigation entry. Put technical codes in the adjacent column.
 - Start with the result or the exact input the reader needs. Identify the game folder, file or record before giving steps. Skip routine computer tasks.
 - Write one action per numbered step. Keep installation and verification separate. State the expected result once.
